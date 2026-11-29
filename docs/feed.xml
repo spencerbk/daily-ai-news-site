@@ -5,8 +5,104 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:30:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Switzerland votes to ease strict arms export rules, exit polls suggest</title>
+      <link>https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-6dead00c43de7b67</guid>
+      <pubDate>Sun, 29 Nov 2026 14:09:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Record Gold Prices Are Fueling Deadly Disease Outbreaks</title>
+      <link>https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html</link>
+      <description>Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-80864af442519aed</guid>
+      <pubDate>Sun, 29 Nov 2026 14:05:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>A stock-market bottom could be forming — but the Fed remains a wild card</title>
+      <link>https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</link>
+      <description>Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-231eb5d336c617dd</guid>
+      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?</title>
+      <link>https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories</link>
+      <description>‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-318419487d82d7c7</guid>
+      <pubDate>Sun, 29 Nov 2026 13:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Netanyahu, Under Pressure, Offers Rival Lead in Unity Government</title>
+      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</link>
+      <description>Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-3f4d160a3ddc3565</guid>
+      <pubDate>Sun, 29 Nov 2026 13:33:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine</title>
+      <link>https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html</link>
+      <description>Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-19c2181a3f62df49</guid>
+      <pubDate>Sun, 29 Nov 2026 13:00:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israeli leadership rivals seek to 'bridge substantial differences' in talks</title>
+      <link>https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-ed7d5a599c7f8148</guid>
+      <pubDate>Sun, 29 Nov 2026 12:51:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images</title>
+      <link>https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</link>
+      <description>AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-f8e4a0f8d8224254</guid>
+      <pubDate>Sun, 29 Nov 2026 12:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+      <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-82207b12919d663e</guid>
+      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
+      <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
+      <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-73f44d865de34c8b</guid>
+      <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+      <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-5abb7c7837008dae</guid>
+      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
+      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
+      <description>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season. Whether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims "bounding-box layout control" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni, OpenAI sunset Sora. The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design, svg, ai, openai, generative-ai, llms, anthropic, claude, gemini, text-to-image, coding-agents</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-8b6b82f76dc9d661</guid>
+      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
+    </item>
     <item>
       <title>What’s the most tax-efficient way to donate to charity?</title>
       <link>https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories</link>
@@ -40,6 +136,14 @@
       <pubDate>Sat, 28 Nov 2026 14:01:00 +0000</pubDate>
     </item>
     <item>
+      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
+      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
+      <description>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-765ab0a36bed52be</guid>
+      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Argentina's bid to stop Falklands oil drilling rejected</title>
       <link>https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss</link>
       <description>A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.</description>
@@ -70,6 +174,14 @@
       <category>bbc-world</category>
       <guid isPermaLink="false">news-83723fd30aef772f</guid>
       <pubDate>Sat, 28 Nov 2026 11:35:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-charts-pie 0.1a0</title>
+      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
+      <description>Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags: datasette-charts, datasette, visualization</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-03ae51522c063f07</guid>
+      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
     </item>
     <item>
       <title>datasette-charts 0.4a0</title>
@@ -687,118 +799,6 @@
       <category>techcrunch-enterprise</category>
       <guid isPermaLink="false">news-6a7990e1ad10d3b0</guid>
       <pubDate>Mon, 23 Nov 2026 17:14:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sierra doubles valuation to $30B within six months as demand for AI in CX takes off</title>
-      <link>https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/</link>
-      <description>Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-d6a5b08e3fa8b3f0</guid>
-      <pubDate>Mon, 23 Nov 2026 14:43:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Presidential villa suffers water and power cuts, Nigerian leader says</title>
-      <link>https://www.bbc.co.uk/news/articles/cv1j65xjjk65o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Bola Tinubu says he was shaving last week when the water cut out - an experience familiar to many Nigerians.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-4b2bd67cb296cc72</guid>
-      <pubDate>Mon, 23 Nov 2026 14:26:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Paolo Bulgari, Heir of Italian Jewelry Dynasty, Dies at 89</title>
-      <link>https://www.nytimes.com/2026/11/23/style/paolo-bulgari-dead.html</link>
-      <description>As the chairman of his family’s company, Mr. Bulgari embraced maximalist aesthetics that recalled ancient Rome. After the 2008 financial crisis, he steered the sale of the business to LVMH.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-d3d91d3fb456400c</guid>
-      <pubDate>Mon, 23 Nov 2026 14:22:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia reverses course and brings Jensen Huang back as CEO</title>
-      <link>https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/</link>
-      <description>The stunning reversal was supported by senior officials in the U.S. government.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-90f831b4fd3ecc8c</guid>
-      <pubDate>Mon, 23 Nov 2026 14:21:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>COP31 Climate Talks Broke Down. Now What?</title>
-      <link>https://www.nytimes.com/2026/11/23/climate/cop31-collapse-what-next.html</link>
-      <description>With big diplomatic efforts faltering, smaller pacts, local leaders and booming clean energy take center stage.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-e0b4fa9f4d6de614</guid>
-      <pubDate>Mon, 23 Nov 2026 14:20:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is Mexico Stepping Up in the War on Drugs?</title>
-      <link>https://www.nytimes.com/2026/11/22/world/americas/mexico-us-cartel-arrests.html</link>
-      <description>With several powerful drug kingpins recently taken down by Mexican forces, some experts see what may be a new chapter beginning in Mexico.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-a5b831f268370148</guid>
-      <pubDate>Mon, 23 Nov 2026 14:20:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?</title>
-      <link>https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories</link>
-      <description>“My wife stopped working outside the home in 1970.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-6c3765051a7892a1</guid>
-      <pubDate>Mon, 23 Nov 2026 14:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grocery stores have ‘staggering deals’ for Thanksgiving — but don’t get used to these lower prices just yet</title>
-      <link>https://www.marketwatch.com/story/grocery-stores-have-staggering-deals-for-thanksgiving-but-dont-get-used-to-these-lower-prices-just-yet-7adfc7f5?mod=mw_rss_topstories</link>
-      <description>Walmart, Target and Amazon are some of the retailers offering meal-basket deals this year.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-1252cb01de9dd2f7</guid>
-      <pubDate>Mon, 23 Nov 2026 14:14:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark</title>
-      <link>https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks</link>
-      <description>Could the scientific method be emergent?</description>
-      <category>import-ai</category>
-      <guid isPermaLink="false">news-3120537bb3c8bcd5</guid>
-      <pubDate>Mon, 23 Nov 2026 14:11:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang reinstated as Nvidia CEO, board chair</title>
-      <link>https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/</link>
-      <description>Board says senior government officials confirmed Huang is "no national security risk."</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-e09aa9a8dd804800</guid>
-      <pubDate>Mon, 23 Nov 2026 14:10:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Flights and train services cancelled in Belgium due to strike</title>
-      <link>https://www.bbc.co.uk/news/articles/cwdr155e2d05o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>A series of strikes have hit Belgium in recent months as the prime minister struggles to agree a budget to cut costs.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-1baaa97b8aff1a7e</guid>
-      <pubDate>Mon, 23 Nov 2026 13:34:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI</title>
-      <link>https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/</link>
-      <description>The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-70a4447641e06e31</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta Muse can do your Black Friday shopping at Walmart</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday</link>
-      <description>Walmart will let Meta's Muse shop on its website on your behalf, allowing the AI agent to find and purchase Black Friday deals. Tomorrow, on Tuesday November 24th, the retail giant will roll out a live implementation of the Agent Gateway it announced last month, which helps AI agents find relevant products for you without […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-106e5d1cffec6462</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>JPMorgan is working on AI agent transactions that don’t involve humans</title>
-      <link>https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html</link>
-      <description>JPMorgan and Hyundai Card are looking to expand the use of AI agents in financial transactions.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-88c202caa782d636</guid>
-      <pubDate>Mon, 23 Nov 2026 06:06:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
