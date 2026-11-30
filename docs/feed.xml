@@ -5,8 +5,158 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>This startup uses AI to predict building and bridge collapses from space</title>
+      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
+      <description>Caelus Space uses AI and satellite images to detect tiny structural shifts</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-80ee505f242e9761</guid>
+      <pubDate>Mon, 30 Nov 2026 14:23:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Held Back on Gaza Deal, Trump Convenes Board of Peace</title>
+      <link>https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</link>
+      <description>President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-a34902b1c4db6f02</guid>
+      <pubDate>Mon, 30 Nov 2026 14:17:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</link>
+      <description>Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-6942c7e309fd781b</guid>
+      <pubDate>Mon, 30 Nov 2026 14:16:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
+      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
+      <description>The eight-months-old startup raised a $200 million Series A led by Coatue.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-f29e0c690520ea11</guid>
+      <pubDate>Mon, 30 Nov 2026 14:11:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>French Former President Loses Appeal in Graft Case</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html</link>
+      <description>Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-0e7ac7524399886f</guid>
+      <pubDate>Mon, 30 Nov 2026 14:04:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda</title>
+      <link>https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories</link>
+      <description>Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-8573d869acc05594</guid>
+      <pubDate>Mon, 30 Nov 2026 13:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AutoFA: Towards Targeted AI Improvement</title>
+      <link>https://huggingface.co/blog/nvidia/autofa</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-39c5aa0c0843bc0f</guid>
+      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
+      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
+      <description>Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-d65e012765b475f4</guid>
+      <pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bill Ackman sees a ‘bull run’ to end 2026</title>
+      <link>https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html</link>
+      <description>Here's why Pershing Square's Bill Ackman sees a strong finish to end the year</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-46f045fd6a31dbbc</guid>
+      <pubDate>Mon, 30 Nov 2026 13:39:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method</title>
+      <link>https://importai.substack.com/p/import-ai-483-googles-self-healing</link>
+      <description>What else reaches back in time besides AI?</description>
+      <category>import-ai</category>
+      <guid isPermaLink="false">news-5cc76b6f6547d2f5</guid>
+      <pubDate>Mon, 30 Nov 2026 13:31:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon launches AI office apps to challenge Microsoft and Google</title>
+      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
+      <description>Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-b497ed89e6c3d6e9</guid>
+      <pubDate>Mon, 30 Nov 2026 13:14:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ghana limits bank withdrawals over cyber-attack targeting financial system</title>
+      <link>https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The move follows days of disruption to digital payments through banks and payment platforms.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-2077daebbbac1a6d</guid>
+      <pubDate>Mon, 30 Nov 2026 12:45:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stocks just had their best Thanksgiving week since 2008. Back then, the S&amp;P 500 plunged on Cyber Monday.</title>
+      <link>https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories</link>
+      <description>Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-21d16dd6fc39c3a9</guid>
+      <pubDate>Mon, 30 Nov 2026 12:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pregnant inmate who took police vehicle recaptured in New Mexico</title>
+      <link>https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-e69c287b23d584e8</guid>
+      <pubDate>Mon, 30 Nov 2026 12:15:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Edge AI in wonderland</title>
+      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-3032eb2f1af83c2c</guid>
+      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <description>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version: Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-c14e84e29b082da2</guid>
+      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>sqlite-utils 4.2.2</title>
+      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
+      <description>Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-ce156a41a2a42c06</guid>
+      <pubDate>Sun, 29 Nov 2026 22:28:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-cc89761acfdce885</guid>
+      <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang scheduled to testify before Congress this week</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
+      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-5e8e56494bfe8152</guid>
+      <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
+    </item>
     <item>
       <title>Switzerland votes to ease strict arms export rules, exit polls suggest</title>
       <link>https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -648,157 +798,6 @@
       <category>marketwatch</category>
       <guid isPermaLink="false">news-eca751c3cc22cec7</guid>
       <pubDate>Tue, 24 Nov 2026 14:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>China Investigates Chen Jining, Shanghai’s Party Leader, as Xi’s Purges Expand</title>
-      <link>https://www.nytimes.com/2026/11/24/world/asia/shanghai-party-leader-investigation-china-xi.html</link>
-      <description>Before his abrupt downfall, the technocratic Chen Jining was seen as a future national leader in Xi Jinping’s China.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-f0d66ad84441ded1</guid>
-      <pubDate>Tue, 24 Nov 2026 14:24:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Murder Charge Reinstated for French Police Officer in Teen’s Shooting</title>
-      <link>https://www.nytimes.com/2026/11/24/world/europe/france-nahel-merzouk.html</link>
-      <description>The killing of Nahel Merzouk, 17, sparked nationwide unrest. The case against the officer accused of involvement has undergone repeated twists and turns.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-64a11bad881d4558</guid>
-      <pubDate>Tue, 24 Nov 2026 14:13:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Norway Has Closed Its Last Coal Mine, Ending a Way of Life in the Arctic</title>
-      <link>https://www.nytimes.com/2026/11/24/world/europe/norway-svalbard-arctic-last-coal-mine.html</link>
-      <description>Svalbard has a mining history that goes back over a century. But this icy archipelago is now a cruise ship destination and a geopolitical hot spot.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-c3476c68bbae8d9b</guid>
-      <pubDate>Tue, 24 Nov 2026 13:56:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fed's John Williams indicates higher interest rates likely 'over time' to address inflation</title>
-      <link>https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html</link>
-      <description>The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-5b5a2db04132ebbb</guid>
-      <pubDate>Tue, 24 Nov 2026 13:33:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-      <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-3c6728c1bfd19879</guid>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Russian governor detained in rare criminal case against regional leader</title>
-      <link>https://www.bbc.co.uk/news/articles/cmwy868v3nneo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Andrei Chibis, head of Russia's northern Murmansk region, is the first governor to be detained for five years.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-a5d5b5c10352d17c</guid>
-      <pubDate>Tue, 24 Nov 2026 12:45:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon says hackers' AI agents found and exploited 0-day with little human input</title>
-      <link>https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</link>
-      <description>The Cairn AI framework is proving to be a boon for defenders and attackers.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-21c67f84759f6dc5</guid>
-      <pubDate>Tue, 24 Nov 2026 12:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israeli air strike kills Hamas internal security chief in Gaza</title>
-      <link>https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Naeem Abu Nahel, who had only been in the position for two months, was targeted in western Gaza City, Gaza's interior ministry says.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-828037c2e0af649f</guid>
-      <pubDate>Tue, 24 Nov 2026 12:12:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-charts 0.2a0</title>
-      <link>https://simonwillison.net/2026/Nov/24/datasette-charts/</link>
-      <description>Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday. Today it's gained integration with Datasette Agent, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Download the video (MP4) I prompt Datasette Agent to "Use #stats to show sqlite-utils downloads over time as a chart" - where typing "#stats" opens a table search box. It shows me a chart inline in the chat, and when I click "Open in the chart builder" it opens the chart in a panel along with the table page. I use the table page to switch to a chart of "datasette", then when I ask the agent "what does the chart show?" it notices that I changed the content in the panel and describes the new Datasette chart to me. Here's a Markdown export of the chat from the video. Tags: datasette-agent, datasette, visualization</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-dea2f8e3c06e9a06</guid>
-      <pubDate>Tue, 24 Nov 2026 04:24:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-agent 0.7a1</title>
-      <link>https://simonwillison.net/2026/Nov/24/datasette-agent/</link>
-      <description>Release: datasette-agent 0.7a1 I small improvement to Datasette Agent: chat sessions can open an iframe side panel, and that panel can then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much more exciting datasette-charts 0.2a0 release. Tags: datasette-agent, datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-80ee2a6733f186e4</guid>
-      <pubDate>Tue, 24 Nov 2026 03:45:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</title>
-      <link>https://simonwillison.net/2026/Nov/23/glm-54/</link>
-      <description>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count. This is the second mention of looped transformers I've seen in the past week - the first was Inkling 2 Mini from Thinking Machines Lab on November 20th, who said: Inkling 2 Mini is a looped transformer, running the middle layers of the model three times for every token. This allows the model to apply more reasoning and reach the right answer with fewer tokens, especially on tasks such as agentic coding that depend on reasoning quality. GLM 5.4 is not (yet?) available as open weights. I tried it out using the Z.ai API, for which I had to sign up for their Coding Plan subscription because 5.4 cannot currently be accessed through the regular API. It turns out both coding plan and regular API share the same OpenAI-compatible Responses API (at https://api.z.ai/api/v1), and the API key for the coding plan worked with that and gave me access to the new model. I built a llm-glm plugin, then realized that llm-zai by Tommy Hughes already exists! I've shipped mine purely because llm-zai doesn't yet support the new model, but I'll likely retire mine once that plugin catches up. Here are pelicans for GLM-5.4 on low, high, and max. This is the max one: I realized I never ran pelicans for GLM-5.3, so here those are for the same effort levels. They look similar in quality to 5.4. It's interesting how GLM 5.1 and GLM 5.2 produced radically different pelicans from other models. The pelicans for 5.3 and 5.4 are much more comparable to those I get from OpenAI or Anthropic models - the previous generations had their own distinctive look. I made a comparison grid showing the four generations of GLM pelicans all in one place. The style transition between 5.2 and 5.3 is pretty stark. Tags: ai, generative-ai, llms, llm, pelican-riding-a-bicycle, llm-release, ai-in-china, glm</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-efc98a45d9318282</guid>
-      <pubDate>Mon, 23 Nov 2026 23:40:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump engineered a risky comeback for Jensen Huang</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated</link>
-      <description>After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out, Trump said that Huang would "end up on his feet." […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-049542555c2cb3db</guid>
-      <pubDate>Mon, 23 Nov 2026 22:25:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia CEO Jensen Huang is back. What happens next?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang</link>
-      <description>After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there was evidence of another affair, this time with an Nvidia executive who reported directly to him, a board meeting that night ended […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-15c28179b2dc3ec9</guid>
-      <pubDate>Mon, 23 Nov 2026 22:10:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes</title>
-      <link>https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/</link>
-      <description>As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-27065c561fbc5a7f</guid>
-      <pubDate>Mon, 23 Nov 2026 22:05:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</title>
-      <link>https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/</link>
-      <description>Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-0d63fb1e6c01db65</guid>
-      <pubDate>Mon, 23 Nov 2026 22:02:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>States sue SpaceX to stop Grok from generating child sex images, revenge porn</title>
-      <link>https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/</link>
-      <description>X says every Grok output is screened, but state AGs say Grok is still making CSAM.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-afbf4ed7c77ae2c8</guid>
-      <pubDate>Mon, 23 Nov 2026 21:30:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and Cisco introduce Shirudo</title>
-      <link>https://openai.com/index/introducing-shirudo</link>
-      <description>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-1d0c151fefed0dea</guid>
-      <pubDate>Mon, 23 Nov 2026 21:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>RoboTrack: Point tracking for real-world robotic manipulation</title>
-      <link>https://huggingface.co/blog/allenai/robotrack</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-ca38829e73128713</guid>
-      <pubDate>Mon, 23 Nov 2026 17:20:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips</title>
-      <link>https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</link>
-      <description>Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-6a7990e1ad10d3b0</guid>
-      <pubDate>Mon, 23 Nov 2026 17:14:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
