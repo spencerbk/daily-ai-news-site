@@ -5,8 +5,182 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:30:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Ukraine Women Raped by Russian Soldiers Seek Justice</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</link>
+      <description>Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b3fbca2f7518c7c3</guid>
+      <pubDate>Wed, 02 Dec 2026 14:28:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.</title>
+      <link>https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html</link>
+      <description>Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-e5a8b01f0fff8ca6</guid>
+      <pubDate>Wed, 02 Dec 2026 14:12:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift</title>
+      <link>https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html</link>
+      <description>In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-ed6174adcd8068c6</guid>
+      <pubDate>Wed, 02 Dec 2026 14:04:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.</title>
+      <link>https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories</link>
+      <description>The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-f217052a06deba97</guid>
+      <pubDate>Wed, 02 Dec 2026 13:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea</title>
+      <link>https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The EU Naval Force says it boarded a tanker in the Arabian Sea suspected of being part of Russia’s ‘shadow fleet’ of ships evading Western oil sanctions.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-b30e78bcaf8547a4</guid>
+      <pubDate>Wed, 02 Dec 2026 13:50:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market</title>
+      <link>https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories</link>
+      <description>Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-05b31c0225890817</guid>
+      <pubDate>Wed, 02 Dec 2026 13:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Robots could be doing household chores in just 1-2 years, Chinese EV firm says</title>
+      <link>https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html</link>
+      <description>Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-9327a647c67dd591</guid>
+      <pubDate>Wed, 02 Dec 2026 13:22:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Where will Warren Buffett's billions go?</title>
+      <link>https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-985d1792a2fc102e</guid>
+      <pubDate>Wed, 02 Dec 2026 13:11:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</title>
+      <link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
+      <description>The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a05883d786b6e98b</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Motional goes driverless in Las Vegas</title>
+      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
+      <description>Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-e053feff5b2085ee</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <description>Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-e16714a289787132</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
+      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
+      <description>Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified "Favorites" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-896da53bd66e31ec</guid>
+      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Will Congress hunt Jensen Huang for sport?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</link>
+      <description>It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the "Great Man" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-75b36f5df335fcf4</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
+      <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
+      <description>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv, youtube, datasette, inaturalist</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-950eee3f42c89b6c</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette 1.0a46</title>
+      <link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
+      <description>Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez: Tags: datasette</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-6b603d60703f95d7</guid>
+      <pubDate>Tue, 01 Dec 2026 23:08:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
+      <link>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</link>
+      <description>New algorithm is wildly impractical. Here's why it matters anyway.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-181ebe261a02b9b2</guid>
+      <pubDate>Tue, 01 Dec 2026 19:17:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
+      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
+      <description>AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-34c5bbb61c7db5c5</guid>
+      <pubDate>Tue, 01 Dec 2026 17:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and AWS expand partnership at re:Invent</title>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-574d73863e278ecf</guid>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inside Ramp's AI Transformation</title>
+      <link>https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</link>
+      <description>Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive</description>
+      <category>pragmatic-engineer</category>
+      <guid isPermaLink="false">news-33b211b9deed5e33</guid>
+      <pubDate>Tue, 01 Dec 2026 16:17:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-8ce253a3f85cd04a</guid>
+      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-9481c9bad7bc5229</guid>
+      <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Huang defends China chip strategy, denies national security violations</title>
+      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
+      <description>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-91808a9b191a5835</guid>
+      <pubDate>Tue, 01 Dec 2026 15:10:22 +0000</pubDate>
+    </item>
     <item>
       <title>This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond</title>
       <link>https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories</link>
@@ -238,7 +412,7 @@
     <item>
       <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
       <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
-      <description>Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]</description>
+      <description>AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.</description>
       <category>techcrunch-enterprise</category>
       <guid isPermaLink="false">news-d65e012765b475f4</guid>
       <pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
@@ -624,179 +798,6 @@
       <category>techcrunch-ai</category>
       <guid isPermaLink="false">news-e5c5d8632474a2a0</guid>
       <pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Jack Despain Zhou</title>
-      <link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</link>
-      <description>Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude. — Jack Despain Zhou, Spitting in the Face of Glaude Tags: ai-misuse, claude, generative-ai, ai, llms</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-316e60a88e0f2ae8</guid>
-      <pubDate>Thu, 26 Nov 2026 15:09:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gérard Depardieu Is Ordered to Stand Trial Over Rape Accusation</title>
-      <link>https://www.nytimes.com/2026/11/26/world/europe/france-depardieu-rape-trial.html</link>
-      <description>The actress Charlotte Arnould has accused the French movie star of raping her in 2018. He has denied any wrongdoing in the case.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-40a8f5ac42986b6d</guid>
-      <pubDate>Thu, 26 Nov 2026 14:17:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia</title>
-      <link>https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html</link>
-      <description>Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-47226d8669ce0930</guid>
-      <pubDate>Thu, 26 Nov 2026 14:01:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Diesel tanker carrying up to 7,000 tonnes sinks near Ibiza, killing one</title>
-      <link>https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The possible environmental damage is still being assessed by Spain's sea rescue service.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-f12611ab34368234</guid>
-      <pubDate>Thu, 26 Nov 2026 14:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>13 Dead and 13 Thought Trapped in Indonesian Mine After Heavy Rain</title>
-      <link>https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html</link>
-      <description>Dozens of workers had been stuck inside the illegal gold mine since Monday, after its narrow shaft flooded.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-6bfa42338fda83f2</guid>
-      <pubDate>Thu, 26 Nov 2026 14:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia and the whole AI trade aren’t out of the woods — not by a long shot</title>
-      <link>https://www.marketwatch.com/story/nvidia-and-the-whole-ai-trade-arent-out-of-the-woods-not-by-a-long-shot-bccc0025?mod=mw_rss_topstories</link>
-      <description>The ‘Bank of AI’ faces a host of troubles ahead.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-16076667d9c24d3c</guid>
-      <pubDate>Thu, 26 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.</title>
-      <link>https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories</link>
-      <description>A rebound off lows for the S&amp;P 500 on Wednesday calms bourses after AI wash out</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-438eb04604498a57</guid>
-      <pubDate>Thu, 26 Nov 2026 13:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Semiconductor chips are the new oil. Here's why</title>
-      <link>https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html</link>
-      <description>Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-37c53964f6b585bb</guid>
-      <pubDate>Thu, 26 Nov 2026 13:19:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Miami runway incident disrupts flights on Thanksgiving eve</title>
-      <link>https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>A FedEx aircraft overran a runway, prompting disruption on one of the busiest travel days of the year.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-94d2e60bc99c64ce</guid>
-      <pubDate>Thu, 26 Nov 2026 13:09:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-      <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-02a088434703556c</guid>
-      <pubDate>Thu, 26 Nov 2026 11:37:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>42 state AGs are trying to stop Character.AI from selling users’ chats</title>
-      <link>https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats</link>
-      <description>A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off "the private chat histories of more than 21 million U.S. accounts - […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-c0f2de19f05669ce</guid>
-      <pubDate>Thu, 26 Nov 2026 09:54:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>sqlite3_rsync: Database Remote-Copy Tool For SQLite</title>
-      <link>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</link>
-      <description>sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as "experimental" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update: Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Tags: backups, sqlite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-9a5f91905dabf645</guid>
-      <pubDate>Thu, 26 Nov 2026 06:08:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>The New York Times warns photographers not to update Photoshop over AI features</title>
-      <link>https://simonwillison.net/2026/Nov/26/hn-50651685/</link>
-      <description>My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too! Photography for a newspaper is photo journalism, and they take it seriously. (Thankfully I did not have a visible stain on my shirt.) Tags: photography, new-york-times, hacker-news, journalism</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-7822140280bf2636</guid>
-      <pubDate>Thu, 26 Nov 2026 05:08:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-d3aa48daa62df585</guid>
-      <pubDate>Thu, 26 Nov 2026 05:05:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</title>
-      <link>https://huggingface.co/blog/training-swarms</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-c01600d4160315a4</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Scott Aaronson</title>
-      <link>https://simonwillison.net/2026/Nov/25/scott-aaronson/</link>
-      <description>It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aaronson Tags: mathematics, llms, ai, generative-ai</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-2c33c3cedb6545ec</guid>
-      <pubDate>Wed, 25 Nov 2026 23:26:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</title>
-      <link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-      <description>The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-707319c903aa5aba</guid>
-      <pubDate>Wed, 25 Nov 2026 22:44:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Copilot code review billing will default to the organization</title>
-      <link>https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization</link>
-      <description>If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog.</description>
-      <category>github-changelog</category>
-      <guid isPermaLink="false">news-c0d40e212e2d5948</guid>
-      <pubDate>Wed, 25 Nov 2026 22:18:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future</title>
-      <link>https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent</link>
-      <description>Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-ceecf9e348f1c1f1</guid>
-      <pubDate>Wed, 25 Nov 2026 21:51:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</title>
-      <link>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/</link>
-      <description>OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-dc85126b0ac71765</guid>
-      <pubDate>Wed, 25 Nov 2026 20:03:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Anthropic builds software in 2026 with Katelyn Lesse</title>
-      <link>https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in</link>
-      <description>Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.</description>
-      <category>pragmatic-engineer</category>
-      <guid isPermaLink="false">news-8bc07deb0c8ad96d</guid>
-      <pubDate>Wed, 25 Nov 2026 17:31:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ars Live recap: Don’t expect military attacks on data centers to stop</title>
-      <link>https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/</link>
-      <description>Militaries have many reasons to target data centers and the cloud in wartime.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-148a75b422c2ea8b</guid>
-      <pubDate>Wed, 25 Nov 2026 16:47:14 +0000</pubDate>
     </item>
   </channel>
 </rss>
