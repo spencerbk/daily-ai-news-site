@@ -5,8 +5,175 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
+      <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link>
+      <description>Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-b76bbd0cca2f15b1</guid>
+      <pubDate>Thu, 03 Dec 2026 14:20:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?</title>
+      <link>https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories</link>
+      <description>“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-c1d3fe73ab871bc8</guid>
+      <pubDate>Thu, 03 Dec 2026 14:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector</title>
+      <link>https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories</link>
+      <description>A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-70f5f89e547a0781</guid>
+      <pubDate>Thu, 03 Dec 2026 14:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
+      <link>https://openai.com/business/customer-stories/intuit</link>
+      <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-cf4c73d79350a6db</guid>
+      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tech companies issue urgent call for advanced security over AI threat</title>
+      <link>https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-e79e1d658c731d7a</guid>
+      <pubDate>Thu, 03 Dec 2026 13:58:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Botswana investigates deaths of over 40 elephants after water pump failure</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Botswana is home to the world's largest elephant population, with more than 130,000 animals.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-dc21103256a209be</guid>
+      <pubDate>Thu, 03 Dec 2026 13:56:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Race to form new Israeli governing coalition hit by ultimatum</title>
+      <link>https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-046886f48b1beaec</guid>
+      <pubDate>Thu, 03 Dec 2026 13:51:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.</title>
+      <link>https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html</link>
+      <description>Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-79f70c4477df8cdb</guid>
+      <pubDate>Thu, 03 Dec 2026 13:48:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu</title>
+      <link>https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html</link>
+      <description>Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-160892d4d3cd6292</guid>
+      <pubDate>Thu, 03 Dec 2026 13:40:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bitcoin vs. AI: Inside the high-stakes competition for capital</title>
+      <link>https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html</link>
+      <description>Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-11c58269895b7f9d</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
+      <description>An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-73df32e1d0044056</guid>
+      <pubDate>Thu, 03 Dec 2026 10:28:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Matthew Prince</title>
+      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+      <description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-f1e3b90038dc1fab</guid>
+      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
+      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-89c5d2b005a4a44c</guid>
+      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+      <description>Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-c3f4a4d6dd26adeb</guid>
+      <pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette Charts: Datasette Advent Day 2</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+      <description>Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization, youtube, datasette, datasette-charts</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-e8a2dcab469a8a42</guid>
+      <pubDate>Wed, 02 Dec 2026 23:59:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <description>The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-757b7357537d45c8</guid>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>The demand for frontier intelligence</title>
+      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-f2921a4160401be4</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</title>
+      <link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link>
+      <description>Google's voice models are finally getting the Gemini 4 treatment.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-291160505e8d71b9</guid>
+      <pubDate>Wed, 02 Dec 2026 19:21:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
+      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
+      <description>Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-1386aadd75d8fa8a</guid>
+      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Ramp builds with AI</title>
+      <link>https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai</link>
+      <description>Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.</description>
+      <category>pragmatic-engineer</category>
+      <guid isPermaLink="false">news-408e34ea7e7f5a65</guid>
+      <pubDate>Wed, 02 Dec 2026 16:56:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <description>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-28c6317fa2443555</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
+    </item>
     <item>
       <title>Ukraine Women Raped by Russian Soldiers Seek Justice</title>
       <link>https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</link>
@@ -30,6 +197,14 @@
       <category>nyt-world</category>
       <guid isPermaLink="false">news-ed6174adcd8068c6</guid>
       <pubDate>Wed, 02 Dec 2026 14:04:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <description>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-b8d920698c57f338</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.</title>
@@ -623,181 +798,6 @@
       <category>nyt-world</category>
       <guid isPermaLink="false">news-b0fc2a2f83a536d6</guid>
       <pubDate>Sat, 28 Nov 2026 14:25:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Afghanistan explosion kills 10 students and injures more than 100, official says</title>
-      <link>https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-a7161e8354243ff4</guid>
-      <pubDate>Sat, 28 Nov 2026 14:10:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?</title>
-      <link>https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories</link>
-      <description>“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-60114b342daed946</guid>
-      <pubDate>Sat, 28 Nov 2026 14:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
-      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-      <description>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-765ab0a36bed52be</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Argentina's bid to stop Falklands oil drilling rejected</title>
-      <link>https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-7f3a66d555c5cb5b</guid>
-      <pubDate>Sat, 28 Nov 2026 13:36:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?</title>
-      <link>https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories</link>
-      <description>Doing nothing and maintaining an even temperament is often the work of gods.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-3b1d5c3b8f8f272b</guid>
-      <pubDate>Sat, 28 Nov 2026 13:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond</title>
-      <link>https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html</link>
-      <description>A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-c9c12734116be40e</guid>
-      <pubDate>Sat, 28 Nov 2026 13:25:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI counter-sues Apple over alleged theft of trade secrets</title>
-      <link>https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-83723fd30aef772f</guid>
-      <pubDate>Sat, 28 Nov 2026 11:35:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-charts-pie 0.1a0</title>
-      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
-      <description>Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags: datasette-charts, datasette, visualization</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-03ae51522c063f07</guid>
-      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-charts 0.4a0</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
-      <description>Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io. The new website includes a tutorial for plugin authors, and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite. Tags: datasette-charts, datasette, visualization, datasette-lite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-c91c032e523155a5</guid>
-      <pubDate>Fri, 27 Nov 2026 23:57:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>How much more are richest Americans spending on the holidays compared to everyone else?</title>
-      <link>https://www.marketwatch.com/story/see-how-much-more-money-the-richest-americans-are-spending-on-the-holidays-compared-to-everyone-else-f0ff3f4b?mod=mw_rss_topstories</link>
-      <description>Most households are getting “squeezed by rising costs of everyday goods,” according to Teneo, but upper-income households “are showing resilience.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-15160fa00a4accc3</guid>
-      <pubDate>Fri, 27 Nov 2026 14:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Android’s DIY widgets are a bit of vibe-coding fun</title>
-      <link>https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</link>
-      <description>Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-24644713102c0e39</guid>
-      <pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?</title>
-      <link>https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories</link>
-      <description>Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-c6bccc7201403dec</guid>
-      <pubDate>Fri, 27 Nov 2026 13:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rare turtles found inside baggage at Amsterdam airport</title>
-      <link>https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The endangered reptiles were bound with duct tape to prevent them moving, officials say.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-b751f41a1b2553aa</guid>
-      <pubDate>Fri, 27 Nov 2026 13:38:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Puma Shen, Critic of China, Could be the Next Mayor of Taipei</title>
-      <link>https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html</link>
-      <description>Puma Shen, who has been sanctioned by China for his efforts to prepare civilians for an invasion, could become Taiwan’s next political star if he wins.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-fdaef6f906fe7aba</guid>
-      <pubDate>Fri, 27 Nov 2026 13:33:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals</title>
-      <link>https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html</link>
-      <description>The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-41209e3c7e9981ac</guid>
-      <pubDate>Fri, 27 Nov 2026 13:29:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'</title>
-      <link>https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-8fbeea27b0d43b99</guid>
-      <pubDate>Fri, 27 Nov 2026 11:44:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-Kenyan governor jailed for 25 years over pregnant girlfriend's murder</title>
-      <link>https://www.bbc.co.uk/news/articles/crx209ekq5xdo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The pregnant student was murdered after leaving a hotel with a journalist she had contacted to discuss her affair with the governor.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-462e342b1c08307e</guid>
-      <pubDate>Fri, 27 Nov 2026 11:22:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail</title>
-      <link>https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html</link>
-      <description>The fate of Lina Attalah and her news outlet, Mada Masr, in two court cases is seen a test of whether the country’s independent press can survive.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-5e9ab4e9fef31ead</guid>
-      <pubDate>Fri, 27 Nov 2026 10:02:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-mcp 0.4</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-mcp/</link>
-      <description>Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44. Tags: model-context-protocol, datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-6481e9f2df718d99</guid>
-      <pubDate>Fri, 27 Nov 2026 00:26:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Taking Trainium3 to the Track: Generating Videos with LTX-2.5</title>
-      <link>https://huggingface.co/blog/video-trainium3</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-2d7f8b4f8454af31</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia hits pause on chip shipments to Southeast Asia</title>
-      <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
-      <description>Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-94305b427e5aac0a</guid>
-      <pubDate>Thu, 26 Nov 2026 20:03:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI proves why efficiency isn’t a virtue</title>
-      <link>https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</link>
-      <description>On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-e5c5d8632474a2a0</guid>
-      <pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
