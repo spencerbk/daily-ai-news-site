@@ -5,8 +5,158 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:30:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>What we know about deadly accident at Russian nuclear centre</title>
+      <link>https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-0cdfc20da02e2d33</guid>
+      <pubDate>Fri, 04 Dec 2026 14:19:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?</title>
+      <link>https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories</link>
+      <description>“He said I’m treating a conversation we had 10 years ago as a contract.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-3ca2589ed7a2dc6d</guid>
+      <pubDate>Fri, 04 Dec 2026 14:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress</title>
+      <link>https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The US president called chips "the most powerful weapon in the world" and said Huang must be protected.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-cbe6a091e3bb4014</guid>
+      <pubDate>Fri, 04 Dec 2026 14:12:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>DoorDash systems were hacked using ‘automated AI tools’</title>
+      <link>https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach</link>
+      <description>DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. "The user data impacted […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-3acae8b22898041e</guid>
+      <pubDate>Fri, 04 Dec 2026 13:57:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say</title>
+      <link>https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html</link>
+      <description>The authorities said that the situation was under control.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-8195d70d5d028ff9</guid>
+      <pubDate>Fri, 04 Dec 2026 13:53:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>More infant remains recovered at former mother-and-babies home</title>
+      <link>https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>A total of 130 children's bodies have now been found since the operation started in July 2025.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-73fb3352270031c9</guid>
+      <pubDate>Fri, 04 Dec 2026 13:37:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist</title>
+      <link>https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories</link>
+      <description>Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-b0ba67881691bb7a</guid>
+      <pubDate>Fri, 04 Dec 2026 13:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The biggest obstacle to runaway AI is paying for compute</title>
+      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
+      <description>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-dfd920e066291a22</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.</title>
+      <link>https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html</link>
+      <description>Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b1e9f83d714be5f0</guid>
+      <pubDate>Fri, 04 Dec 2026 12:50:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI video can now reframe reality, making it harder than ever to tell what’s real</title>
+      <link>https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat</link>
+      <description>AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-d344f882119e59bc</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Top Chinese golf courses shut abruptly in 'biggest scale' crackdown</title>
+      <link>https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html</link>
+      <description>Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-76d66f53d630597e</guid>
+      <pubDate>Fri, 04 Dec 2026 05:17:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
+      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
+      <description>Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-8b6fa013cae634e7</guid>
+      <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-dbb2285f26a4166a</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
+      <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
+      <description>Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the "label column" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube, datasette</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-f15f71e32aec1046</guid>
+      <pubDate>Thu, 03 Dec 2026 23:59:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon tightens safety rules after AI toys teach kids about knives and sex</title>
+      <link>https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</link>
+      <description>Chatbot-powered toys need "pre-approval," content filtering before being sold.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-179f3baca03445f7</guid>
+      <pubDate>Thu, 03 Dec 2026 21:38:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-graphql 3.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+      <description>Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one. I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette, graphql</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-63a15405048f384c</guid>
+      <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/</link>
+      <description>Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-a2402cbd719b3d56</guid>
+      <pubDate>Thu, 03 Dec 2026 18:39:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Pulse: new gig offers devs $150-$250p/h to train AI models</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150</link>
+      <description>Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more</description>
+      <category>pragmatic-engineer</category>
+      <guid isPermaLink="false">news-8a663291f2a4ca66</guid>
+      <pubDate>Thu, 03 Dec 2026 17:20:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-c794660dc50f3523</guid>
+      <pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
+    </item>
     <item>
       <title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
       <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link>
@@ -646,158 +796,6 @@
       <category>huggingface-blog</category>
       <guid isPermaLink="false">news-3032eb2f1af83c2c</guid>
       <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netomi unlocks the agentic web for the enterprise</title>
-      <link>https://openai.com/business/customer-stories/netomi-2026</link>
-      <description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-56ed04547c658dca</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
-      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <description>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version: Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-c14e84e29b082da2</guid>
-      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>sqlite-utils 4.2.2</title>
-      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
-      <description>Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-ce156a41a2a42c06</guid>
-      <pubDate>Sun, 29 Nov 2026 22:28:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
-      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
-      <description>Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-cc89761acfdce885</guid>
-      <pubDate>Sun, 29 Nov 2026 21:54:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang scheduled to testify before Congress this week</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week</link>
-      <description>Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-5e8e56494bfe8152</guid>
-      <pubDate>Sun, 29 Nov 2026 21:43:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Switzerland votes to ease strict arms export rules, exit polls suggest</title>
-      <link>https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-6dead00c43de7b67</guid>
-      <pubDate>Sun, 29 Nov 2026 14:09:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Record Gold Prices Are Fueling Deadly Disease Outbreaks</title>
-      <link>https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html</link>
-      <description>Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-80864af442519aed</guid>
-      <pubDate>Sun, 29 Nov 2026 14:05:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>A stock-market bottom could be forming — but the Fed remains a wild card</title>
-      <link>https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories</link>
-      <description>Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-231eb5d336c617dd</guid>
-      <pubDate>Sun, 29 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?</title>
-      <link>https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories</link>
-      <description>‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-318419487d82d7c7</guid>
-      <pubDate>Sun, 29 Nov 2026 13:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netanyahu, Under Pressure, Offers Rival Lead in Unity Government</title>
-      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html</link>
-      <description>Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-3f4d160a3ddc3565</guid>
-      <pubDate>Sun, 29 Nov 2026 13:33:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine</title>
-      <link>https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html</link>
-      <description>Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-19c2181a3f62df49</guid>
-      <pubDate>Sun, 29 Nov 2026 13:00:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israeli leadership rivals seek to 'bridge substantial differences' in talks</title>
-      <link>https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-ed7d5a599c7f8148</guid>
-      <pubDate>Sun, 29 Nov 2026 12:51:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images</title>
-      <link>https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories</link>
-      <description>AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-f8e4a0f8d8224254</guid>
-      <pubDate>Sun, 29 Nov 2026 12:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <description>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-82207b12919d663e</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Samsung is testing a feature that changes the angle of photos you’ve already taken</title>
-      <link>https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera</link>
-      <description>Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-73f44d865de34c8b</guid>
-      <pubDate>Sat, 28 Nov 2026 18:54:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <description>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-5abb7c7837008dae</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
-      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-      <description>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season. Whether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims "bounding-box layout control" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni, OpenAI sunset Sora. The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design, svg, ai, openai, generative-ai, llms, anthropic, claude, gemini, text-to-image, coding-agents</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-8b6b82f76dc9d661</guid>
-      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>What’s the most tax-efficient way to donate to charity?</title>
-      <link>https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories</link>
-      <description>How to make your donations beneficial for both you and the recipient</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-b40cb0c1c8f3dd4f</guid>
-      <pubDate>Sat, 28 Nov 2026 14:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says</title>
-      <link>https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html</link>
-      <description>The aid group condemned the attack on a medical facility. Israel said it had conducted a targeted strike that killed two security guards it said were Hamas operatives.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b0fc2a2f83a536d6</guid>
-      <pubDate>Sat, 28 Nov 2026 14:25:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
