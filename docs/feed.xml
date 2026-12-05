@@ -5,8 +5,167 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Trump just signed a law to speed up energy projects. What it means for customers and businesses</title>
+      <link>https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html</link>
+      <description>A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-4ddbfadb707033fa</guid>
+      <pubDate>Sat, 05 Dec 2026 13:54:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.</title>
+      <link>https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories</link>
+      <description>From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-26d1f1b1cef8d402</guid>
+      <pubDate>Sat, 05 Dec 2026 13:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.</title>
+      <link>https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories</link>
+      <description>A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-71e595fa50e01336</guid>
+      <pubDate>Sat, 05 Dec 2026 13:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Gambia’s Unique Marble Voting System Faces an Uncertain Future</title>
+      <link>https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html</link>
+      <description>An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-5c23c2cf8cc228d8</guid>
+      <pubDate>Sat, 05 Dec 2026 13:23:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</title>
+      <link>https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html</link>
+      <description>“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-e03db0d410b971e9</guid>
+      <pubDate>Sat, 05 Dec 2026 13:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pilot rescued after US fighter jet downed in Strait of Hormuz</title>
+      <link>https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-00d160a730dcb0e4</guid>
+      <pubDate>Sat, 05 Dec 2026 12:28:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay</title>
+      <link>https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-65b4340dd35eb558</guid>
+      <pubDate>Sat, 05 Dec 2026 12:07:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Annual Review</title>
+      <link>https://www.nytimes.com/2026/12/05/briefing/annual-review.html</link>
+      <description>It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-ffaa4ffd99e4eaae</guid>
+      <pubDate>Sat, 05 Dec 2026 11:46:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Lawrence Lessig</title>
+      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+      <description>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig, Against AI-shaming Tags: lawrence-lessig, ai-ethics, ai</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-eb725a415862e742</guid>
+      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <description>Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-b60826091ad0e17e</guid>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <description>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-dde2fffd59d46fa3</guid>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+      <description>Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-94ed6855d64a8d10</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+      <description>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite. See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube, datasette, webassembly, pyodide, datasette-lite</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-3d3fa7c7b04e0866</guid>
+      <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <description>You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.</description>
+      <category>techcrunch-enterprise</category>
+      <guid isPermaLink="false">news-0e8759300aa8b9e3</guid>
+      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Robo-soldier startup imploding after co-founder firing, missed payrolls</title>
+      <link>https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/</link>
+      <description>Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-d11da8cbbe9cb677</guid>
+      <pubDate>Fri, 04 Dec 2026 20:37:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ars Live: How to make sure AI benefits society</title>
+      <link>https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/</link>
+      <description>Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-bc43c86f307822df</guid>
+      <pubDate>Fri, 04 Dec 2026 19:48:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>November sponsors-only newsletter</title>
+      <link>https://simonwillison.net/2026/Dec/4/november/</link>
+      <description>I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-14801dcea69b8d95</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump is flip-flopping on Jensen Huang — or is he?</title>
+      <link>https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth</link>
+      <description>President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been "nothing criminal, certainly." Just one day earlier, Trump told The New York Times that "Republicans should […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-4e02ed2490cfa889</guid>
+      <pubDate>Fri, 04 Dec 2026 18:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Expanding AI access for California’s public servants</title>
+      <link>https://openai.com/index/expanding-ai-access-california-government</link>
+      <description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-9d20888656615720</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-294380d1fa5d8b93</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+    </item>
     <item>
       <title>What we know about deadly accident at Russian nuclear centre</title>
       <link>https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -640,162 +799,6 @@
       <category>github-changelog</category>
       <guid isPermaLink="false">news-fc752a80e7258768</guid>
       <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Week Progress</title>
-      <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
-      <description>Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic, tools</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-1896c9221e1d7fab</guid>
-      <pubDate>Mon, 30 Nov 2026 19:57:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
-      <link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
-      <description>How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.</description>
-      <category>github-blog</category>
-      <guid isPermaLink="false">news-83b28f1b45d4ea3b</guid>
-      <pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-4dbb5820bd85079e</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
-      <link>https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
-      <description>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.</description>
-      <category>github-blog</category>
-      <guid isPermaLink="false">news-bb60ecb806f6875a</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-7d9b2122caf56112</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>This startup uses AI to predict building and bridge collapses from space</title>
-      <link>https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/</link>
-      <description>Caelus Space uses AI and satellite images to detect tiny structural shifts</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-80ee505f242e9761</guid>
-      <pubDate>Mon, 30 Nov 2026 14:23:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Held Back on Gaza Deal, Trump Convenes Board of Peace</title>
-      <link>https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</link>
-      <description>President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-a34902b1c4db6f02</guid>
-      <pubDate>Mon, 30 Nov 2026 14:17:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</link>
-      <description>Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-6942c7e309fd781b</guid>
-      <pubDate>Mon, 30 Nov 2026 14:16:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
-      <link>https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/</link>
-      <description>The eight-months-old startup raised a $200 million Series A led by Coatue.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-f29e0c690520ea11</guid>
-      <pubDate>Mon, 30 Nov 2026 14:11:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>French Former President Loses Appeal in Graft Case</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html</link>
-      <description>Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-0e7ac7524399886f</guid>
-      <pubDate>Mon, 30 Nov 2026 14:04:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda</title>
-      <link>https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories</link>
-      <description>Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-8573d869acc05594</guid>
-      <pubDate>Mon, 30 Nov 2026 13:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AutoFA: Towards Targeted AI Improvement</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-39c5aa0c0843bc0f</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
-      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
-      <description>AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-d65e012765b475f4</guid>
-      <pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bill Ackman sees a ‘bull run’ to end 2026</title>
-      <link>https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html</link>
-      <description>Here's why Pershing Square's Bill Ackman sees a strong finish to end the year</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-46f045fd6a31dbbc</guid>
-      <pubDate>Mon, 30 Nov 2026 13:39:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method</title>
-      <link>https://importai.substack.com/p/import-ai-483-googles-self-healing</link>
-      <description>What else reaches back in time besides AI?</description>
-      <category>import-ai</category>
-      <guid isPermaLink="false">news-5cc76b6f6547d2f5</guid>
-      <pubDate>Mon, 30 Nov 2026 13:31:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon launches AI office apps to challenge Microsoft and Google</title>
-      <link>https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides</link>
-      <description>Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-b497ed89e6c3d6e9</guid>
-      <pubDate>Mon, 30 Nov 2026 13:14:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ghana limits bank withdrawals over cyber-attack targeting financial system</title>
-      <link>https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The move follows days of disruption to digital payments through banks and payment platforms.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-2077daebbbac1a6d</guid>
-      <pubDate>Mon, 30 Nov 2026 12:45:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stocks just had their best Thanksgiving week since 2008. Back then, the S&amp;P 500 plunged on Cyber Monday.</title>
-      <link>https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories</link>
-      <description>Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-21d16dd6fc39c3a9</guid>
-      <pubDate>Mon, 30 Nov 2026 12:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pregnant inmate who took police vehicle recaptured in New Mexico</title>
-      <link>https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-e69c287b23d584e8</guid>
-      <pubDate>Mon, 30 Nov 2026 12:15:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Edge AI in wonderland</title>
-      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-3032eb2f1af83c2c</guid>
-      <pubDate>Mon, 30 Nov 2026 11:16:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
