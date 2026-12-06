@@ -5,8 +5,144 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Israel’s Eisenkot Pushes to Form a Government as Deadline Looms</title>
+      <link>https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html</link>
+      <description>Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-bb6ea99b605a22cf</guid>
+      <pubDate>Sun, 06 Dec 2026 14:16:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates</title>
+      <link>https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories</link>
+      <description>AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-c1a6376c895547b6</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Surfer dies in shark attack in eastern Australia</title>
+      <link>https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-89b3e05c7c74debb</guid>
+      <pubDate>Sun, 06 Dec 2026 13:24:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>One year on from Bondi Beach shooting, Australia remembers</title>
+      <link>https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-1e53381cd9fe5b5e</guid>
+      <pubDate>Sun, 06 Dec 2026 13:04:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>U.S. dollar rally faces a major test as the Fed and a key inflation report loom</title>
+      <link>https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories</link>
+      <description>The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-d66ce19891f34288</guid>
+      <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang’s Senate performance was revealing — but not because of his answers</title>
+      <link>https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories</link>
+      <description>The man once regarded as an AI kingpin seemed gray, ordinary and humbled.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-f131b82556d813af</guid>
+      <pubDate>Sun, 06 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hamas military chief killed in overnight Gaza strike</title>
+      <link>https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The IDF says Nafez Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-859a57d09925a04e</guid>
+      <pubDate>Sun, 06 Dec 2026 12:17:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>El Niño Is Weakening a Key Natural Defense Against Warming</title>
+      <link>https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html</link>
+      <description>Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-e0bb434e69ffa987</guid>
+      <pubDate>Sun, 06 Dec 2026 10:02:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-3472e9852ecd16f2</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <description>Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH. Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-78c9d60c21dd67d7</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brooklyn art space faces backlash after hosting Palantir holiday party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party</link>
+      <description>Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-f9c8f6bb2c9b4463</guid>
+      <pubDate>Sat, 05 Dec 2026 22:46:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-03ab832ce1952ba7</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</link>
+      <description>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the "frontier SI companies" referred to […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-aa094c6772274c77</guid>
+      <pubDate>Sat, 05 Dec 2026 19:49:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-ad0bab3d154fde9c</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Joint statement from OpenAI and Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+      <description>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠. — Joint statement from OpenAI and Anthropic, on recent advances in cryptography Tags: anthropic, ai-security-research, openai, cryptography, ai</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-eae8be8904435bdd</guid>
+      <pubDate>Sat, 05 Dec 2026 18:13:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <description>Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-8925283b2a21f1ae</guid>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to train your robot, with Odyssey CEO Oliver Cameron</title>
+      <link>https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation</link>
+      <description>We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-84099a80f39a3bf6</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Trump just signed a law to speed up energy projects. What it means for customers and businesses</title>
       <link>https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html</link>
@@ -70,6 +206,14 @@
       <category>nyt-world</category>
       <guid isPermaLink="false">news-ffaa4ffd99e4eaae</guid>
       <pubDate>Sat, 05 Dec 2026 11:46:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+      <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-819f28e69b8a52d5</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Quoting Lawrence Lessig</title>
@@ -656,149 +800,6 @@
       <category>huggingface-blog</category>
       <guid isPermaLink="false">news-9481c9bad7bc5229</guid>
       <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Huang defends China chip strategy, denies national security violations</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <description>Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-91808a9b191a5835</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond</title>
-      <link>https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories</link>
-      <description>The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-f3323d96a5e70dc2</guid>
-      <pubDate>Tue, 01 Dec 2026 14:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.N. Releases ‘Nature Relationship Index’ to Compare Countries</title>
-      <link>https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html</link>
-      <description>A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-2e0ae6efa8654073</guid>
-      <pubDate>Tue, 01 Dec 2026 14:12:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-president Duterte defence dismiss death squad accusations as 'folklore'</title>
-      <link>https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-4103cb2c9efb3e8d</guid>
-      <pubDate>Tue, 01 Dec 2026 14:11:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
-      <link>https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-      <description>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-fb80d992500f8a00</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>I’ve been married for 58 years and we’ve shared every penny. Why do so many couples keep their finances separate?</title>
-      <link>https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories</link>
-      <description>“My wife stopped working outside the home in 1970.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-6c3765051a7892a1</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</title>
-      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
-      <description>The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-4554733ce43384ca</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia</title>
-      <link>https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</link>
-      <description>The leaders of North Korea and China held a meeting in Beijing on Tuesday, with Xi Jinping calling for the friendship between the long-term partners to reach new heights.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-08474c89615a51e1</guid>
-      <pubDate>Tue, 01 Dec 2026 13:57:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'</title>
-      <link>https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Two churches are damaged, one heavily, with attackers leaving graffiti saying "holy war".</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-373c5a48c4ec6773</guid>
-      <pubDate>Tue, 01 Dec 2026 13:46:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia's Huang faces national security questions from Congress over alleged China spy</title>
-      <link>https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-280ddbd911ef6b91</guid>
-      <pubDate>Tue, 01 Dec 2026 13:35:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gen Z is more likely to bet on sports than invest, poll finds</title>
-      <link>https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html</link>
-      <description>A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-4519a293f9798f32</guid>
-      <pubDate>Tue, 01 Dec 2026 13:03:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Valve cancels indie game showcase amid a deluge of AI slop</title>
-      <link>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</link>
-      <description>Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a "substantial increase in games and related content". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-17b0270f7c539d6c</guid>
-      <pubDate>Tue, 01 Dec 2026 11:48:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <description>Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-ed7669a97ff74302</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic says its AI hasn’t broken current encryption standards</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world</link>
-      <description>Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: "Cryptography Incident Review Group," followed by a link to a bare-bones website. The site listed "a group of cryptographers" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-aee7a0c119df9bdc</guid>
-      <pubDate>Mon, 30 Nov 2026 23:06:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>February's Steam Next Fest is canceled as Valve is swamped by AI slop</title>
-      <link>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</link>
-      <description>Platform review process can't keep up with "the recent substantial increase in games."</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-5088db579484b243</guid>
-      <pubDate>Mon, 30 Nov 2026 22:19:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>State of Open Source on Hugging Face: Fall 2026</title>
-      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-e093bb0035b60f22</guid>
-      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude Opus 4.8 (fast) deprecated on November 30, 2026</title>
-      <link>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026</link>
-      <description>As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.</description>
-      <category>github-changelog</category>
-      <guid isPermaLink="false">news-6b122db809f92121</guid>
-      <pubDate>Mon, 30 Nov 2026 21:12:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automation and more in GitHub Copilot for JetBrains</title>
-      <link>https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains</link>
-      <description>This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog.</description>
-      <category>github-changelog</category>
-      <guid isPermaLink="false">news-fc752a80e7258768</guid>
-      <pubDate>Mon, 30 Nov 2026 19:59:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
