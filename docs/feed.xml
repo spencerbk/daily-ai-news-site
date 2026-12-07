@@ -5,8 +5,144 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:30:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year</title>
+      <link>https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html</link>
+      <description>The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b43ca0d9d975bc56</guid>
+      <pubDate>Mon, 07 Dec 2026 14:25:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
+      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
+      <description>Tesla said it is also dissolving its special committee that was formed to handle the merger.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-f2ab25699fe3d61a</guid>
+      <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI</title>
+      <link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link>
+      <description>Who decides about the moon?</description>
+      <category>import-ai</category>
+      <guid isPermaLink="false">news-5a3da60e49834e2d</guid>
+      <pubDate>Mon, 07 Dec 2026 14:02:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.</title>
+      <link>https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html</link>
+      <description>Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-ea959d98909fe7eb</guid>
+      <pubDate>Mon, 07 Dec 2026 14:01:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Standard of living drops in retirement as emergency savings lag and costs climb</title>
+      <link>https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories</link>
+      <description>35% of retirees reported saving much less than was needed for retirement, new research shows</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-ce5e80b01af44987</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’</title>
+      <link>https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories</link>
+      <description>“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-d4906debe65cf1a0</guid>
+      <pubDate>Mon, 07 Dec 2026 13:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu</title>
+      <link>https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html</link>
+      <description>Gadi Eisenkot’s new government must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-3475c161bec631eb</guid>
+      <pubDate>Mon, 07 Dec 2026 13:38:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Elon Musk's Tesla and SpaceX call off talks over mega-merger</title>
+      <link>https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>A combination of the two companies would have marked one of the largest mergers in history.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-01549ef386cfb846</guid>
+      <pubDate>Mon, 07 Dec 2026 13:04:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</title>
+      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
+      <description>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-713b61aeaf8082df</guid>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</title>
+      <link>https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-cdab1ff3fdcf9df9</guid>
+      <pubDate>Mon, 07 Dec 2026 12:48:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Welcome to the age of AI paranoia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
+      <description>Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-7afd873653051fa4</guid>
+      <pubDate>Mon, 07 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LLM UI Smells &amp; How to Avoid Them</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+      <description>LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments: Monospace "Eyebrows" &amp; Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy &amp; Headers where the model can't resist adding "All files processed locally in your browser" to any tool that uses &lt;input tye="file"&gt; without uploading to a server. "Fingernail" Cards &amp; Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy, which Taylor describes as "Every screen reads like an insecure startup landing page". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai, generative-ai, llms, claude</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-21811669dfc5d265</guid>
+      <pubDate>Mon, 07 Dec 2026 05:33:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’</title>
+      <link>https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html</link>
+      <description>Modern China's first generation of entrepreneurs face a business transition test.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-1e6468f138e99f76</guid>
+      <pubDate>Mon, 07 Dec 2026 00:52:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <description>Anything is recommending that its app-building customers migrate to rival Replit.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-f336363ab7e2cf44</guid>
+      <pubDate>Sun, 06 Dec 2026 21:42:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</title>
+      <link>https://simonwillison.net/2026/Dec/6/datasette-apps/</link>
+      <description>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README. Tags: datasette, datasette-apps</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-e9a5d0e989d3121e</guid>
+      <pubDate>Sun, 06 Dec 2026 21:40:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apple could build an App Store for AI agents</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</link>
+      <description>We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-de9e873ad9967df9</guid>
+      <pubDate>Sun, 06 Dec 2026 19:11:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>YouTube is demonetizing AI music</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music</link>
+      <description>YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-59c6f2f7c7dfd345</guid>
+      <pubDate>Sun, 06 Dec 2026 16:21:15 +0000</pubDate>
+    </item>
     <item>
       <title>Israel’s Eisenkot Pushes to Form a Government as Deadline Looms</title>
       <link>https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html</link>
@@ -72,9 +208,9 @@
       <pubDate>Sun, 06 Dec 2026 10:02:14 +0000</pubDate>
     </item>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</description>
+      <description>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</description>
       <category>simonwillison</category>
       <guid isPermaLink="false">news-3472e9852ecd16f2</guid>
       <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
@@ -666,140 +802,6 @@
       <category>marketwatch</category>
       <guid isPermaLink="false">news-f217052a06deba97</guid>
       <pubDate>Wed, 02 Dec 2026 13:52:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea</title>
-      <link>https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The EU Naval Force says it boarded a tanker in the Arabian Sea suspected of being part of Russia’s ‘shadow fleet’ of ships evading Western oil sanctions.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-b30e78bcaf8547a4</guid>
-      <pubDate>Wed, 02 Dec 2026 13:50:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market</title>
-      <link>https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories</link>
-      <description>Major investors pay tribute to the late Warren Buffett, who has died just as markets are grappling with uncertainty around one of the biggest investment themes in decades.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-05b31c0225890817</guid>
-      <pubDate>Wed, 02 Dec 2026 13:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robots could be doing household chores in just 1-2 years, Chinese EV firm says</title>
-      <link>https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html</link>
-      <description>Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-9327a647c67dd591</guid>
-      <pubDate>Wed, 02 Dec 2026 13:22:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Where will Warren Buffett's billions go?</title>
-      <link>https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-985d1792a2fc102e</guid>
-      <pubDate>Wed, 02 Dec 2026 13:11:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture</title>
-      <link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
-      <description>The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-a05883d786b6e98b</guid>
-      <pubDate>Wed, 02 Dec 2026 13:01:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Motional goes driverless in Las Vegas</title>
-      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
-      <description>Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-e053feff5b2085ee</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
-      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
-      <description>Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-e16714a289787132</guid>
-      <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</title>
-      <link>https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries</link>
-      <description>Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified "Favorites" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-896da53bd66e31ec</guid>
-      <pubDate>Wed, 02 Dec 2026 12:27:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Will Congress hunt Jensen Huang for sport?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics</link>
-      <description>It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the "Great Man" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-75b36f5df335fcf4</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
-      <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
-      <description>Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv, youtube, datasette, inaturalist</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-950eee3f42c89b6c</guid>
-      <pubDate>Tue, 01 Dec 2026 23:59:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette 1.0a46</title>
-      <link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
-      <description>Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez: Tags: datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-6b603d60703f95d7</guid>
-      <pubDate>Tue, 01 Dec 2026 23:08:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Forget the hyperbole. Here's what Anthropic's encryption paper really means.</title>
-      <link>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</link>
-      <description>New algorithm is wildly impractical. Here's why it matters anyway.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-181ebe261a02b9b2</guid>
-      <pubDate>Tue, 01 Dec 2026 19:17:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <description>AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-34c5bbb61c7db5c5</guid>
-      <pubDate>Tue, 01 Dec 2026 17:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and AWS expand partnership at re:Invent</title>
-      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-574d73863e278ecf</guid>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Inside Ramp's AI Transformation</title>
-      <link>https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation</link>
-      <description>Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive</description>
-      <category>pragmatic-engineer</category>
-      <guid isPermaLink="false">news-33b211b9deed5e33</guid>
-      <pubDate>Tue, 01 Dec 2026 16:17:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-8ce253a3f85cd04a</guid>
-      <pubDate>Tue, 01 Dec 2026 15:56:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-9481c9bad7bc5229</guid>
-      <pubDate>Tue, 01 Dec 2026 15:50:26 +0000</pubDate>
     </item>
   </channel>
 </rss>
