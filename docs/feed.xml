@@ -5,8 +5,151 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:30:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue</title>
+      <link>https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html</link>
+      <description>As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b36541b61f7aec6b</guid>
+      <pubDate>Tue, 08 Dec 2026 14:12:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945</title>
+      <link>https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right</link>
+      <description>The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-e13d28bb6617c568</guid>
+      <pubDate>Tue, 08 Dec 2026 14:11:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Alexandria Ocasio-Cortez to run for Senate in 2028</title>
+      <link>https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-342aec99d0d6ed51</guid>
+      <pubDate>Tue, 08 Dec 2026 14:10:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party</title>
+      <link>https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html</link>
+      <description>Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-c5e5880e46217335</guid>
+      <pubDate>Tue, 08 Dec 2026 14:09:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</title>
+      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
+      <description>Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-40fed6cb80fa52bb</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say</title>
+      <link>https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories</link>
+      <description>As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-499e22482245745c</guid>
+      <pubDate>Tue, 08 Dec 2026 13:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Far right takes power in German state for first time since World War Two</title>
+      <link>https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-89ba919a5d2b39ce</guid>
+      <pubDate>Tue, 08 Dec 2026 13:44:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Verge’s 2026 in review</title>
+      <link>https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</link>
+      <description>2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-1d57f0c6bde26bb9</guid>
+      <pubDate>Tue, 08 Dec 2026 13:35:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.</title>
+      <link>https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories</link>
+      <description>The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-166a8a53b46777b8</guid>
+      <pubDate>Tue, 08 Dec 2026 13:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return</title>
+      <link>https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories</link>
+      <description>Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-0d049d8923861351</guid>
+      <pubDate>Tue, 08 Dec 2026 13:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>New York Times sues SpaceX over Grok copyright infringement</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
+      <description>The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-f5057674b7581418</guid>
+      <pubDate>Tue, 08 Dec 2026 11:35:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-d225005933e13ff5</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-9d8294588bf0e28a</guid>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Post-quantum SSH on the Hub</title>
+      <link>https://huggingface.co/blog/ssh-post-quantum</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-58b934a41ffdc688</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <description>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \ --model Qwen4-35B-A3B \ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-a941d232ddf26b17</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <description>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here. I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - "ocean" becoming "oceonography" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-a465ea7fa9e60286</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hosted agents on your own AKS cluster, in public preview</title>
+      <link>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/</link>
+      <description>Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started. The post Hosted agents on your own AKS cluster, in public preview appeared first on Microsoft Foundry Blog.</description>
+      <category>devblogs-msft-foundry</category>
+      <guid isPermaLink="false">news-be98d7e70bd3022c</guid>
+      <pubDate>Mon, 07 Dec 2026 21:32:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</title>
+      <link>https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/</link>
+      <description>Iran posted photos and video of a beached US Saronic Corsair drone boat.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-b6e5ccdd6482024e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:02:43 +0000</pubDate>
+    </item>
     <item>
       <title>The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year</title>
       <link>https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html</link>
@@ -110,6 +253,13 @@
       <category>cnbc-finance</category>
       <guid isPermaLink="false">news-1e6468f138e99f76</guid>
       <pubDate>Mon, 07 Dec 2026 00:52:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-40bcf391c440e771</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
@@ -651,157 +801,6 @@
       <category>bbc-world</category>
       <guid isPermaLink="false">news-046886f48b1beaec</guid>
       <pubDate>Thu, 03 Dec 2026 13:51:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.</title>
-      <link>https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html</link>
-      <description>Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-79f70c4477df8cdb</guid>
-      <pubDate>Thu, 03 Dec 2026 13:48:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu</title>
-      <link>https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html</link>
-      <description>Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-160892d4d3cd6292</guid>
-      <pubDate>Thu, 03 Dec 2026 13:40:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bitcoin vs. AI: Inside the high-stakes competition for capital</title>
-      <link>https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html</link>
-      <description>Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-11c58269895b7f9d</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
-      <description>An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-73df32e1d0044056</guid>
-      <pubDate>Thu, 03 Dec 2026 10:28:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Matthew Prince</title>
-      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
-      <description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-f1e3b90038dc1fab</guid>
-      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
-      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-89c5d2b005a4a44c</guid>
-      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
-      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
-      <description>Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-c3f4a4d6dd26adeb</guid>
-      <pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Datasette Charts: Datasette Advent Day 2</title>
-      <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
-      <description>Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization, youtube, datasette, datasette-charts</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-e8a2dcab469a8a42</guid>
-      <pubDate>Wed, 02 Dec 2026 23:59:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
-      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
-      <description>The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-757b7357537d45c8</guid>
-      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>The demand for frontier intelligence</title>
-      <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-      <description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-f2921a4160401be4</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</title>
-      <link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link>
-      <description>Google's voice models are finally getting the Gemini 4 treatment.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-291160505e8d71b9</guid>
-      <pubDate>Wed, 02 Dec 2026 19:21:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google says its new Gemini 4 voice model is faster — and can speak before you do</title>
-      <link>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</link>
-      <description>Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-1386aadd75d8fa8a</guid>
-      <pubDate>Wed, 02 Dec 2026 19:01:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Ramp builds with AI</title>
-      <link>https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai</link>
-      <description>Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.</description>
-      <category>pragmatic-engineer</category>
-      <guid isPermaLink="false">news-408e34ea7e7f5a65</guid>
-      <pubDate>Wed, 02 Dec 2026 16:56:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
-      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
-      <description>In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-28c6317fa2443555</guid>
-      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine Women Raped by Russian Soldiers Seek Justice</title>
-      <link>https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</link>
-      <description>Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b3fbca2f7518c7c3</guid>
-      <pubDate>Wed, 02 Dec 2026 14:28:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.</title>
-      <link>https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html</link>
-      <description>Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-e5a8b01f0fff8ca6</guid>
-      <pubDate>Wed, 02 Dec 2026 14:12:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift</title>
-      <link>https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html</link>
-      <description>In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-ed6174adcd8068c6</guid>
-      <pubDate>Wed, 02 Dec 2026 14:04:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
-      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-      <description>By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-b8d920698c57f338</guid>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.</title>
-      <link>https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories</link>
-      <description>The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-f217052a06deba97</guid>
-      <pubDate>Wed, 02 Dec 2026 13:52:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
