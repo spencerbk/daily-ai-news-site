@@ -5,8 +5,128 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:30:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:30:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Eisenkot Gets to Work in Israel Even as Protests Erupt</title>
+      <link>https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html</link>
+      <description>Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-75006a35caad48a9</guid>
+      <pubDate>Sun, 13 Dec 2026 14:21:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.</title>
+      <link>https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories</link>
+      <description>Financial markets are flashing several warning signs about the U.S. economy’s resilience.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-f76bbfa3b29ec1ee</guid>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</title>
+      <link>https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html</link>
+      <description>Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-346e528044248866</guid>
+      <pubDate>Sun, 13 Dec 2026 12:36:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Me, Svalbard and the World’s Last Seeds</title>
+      <link>https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html</link>
+      <description>As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b57e7e0fc4ff8d3c</guid>
+      <pubDate>Sun, 13 Dec 2026 12:25:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Republicans win last two House seats of midterms following Louisiana runoffs</title>
+      <link>https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Saturday's vote was triggered after no candidate won a majority in November's midterm elections.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-dcb369d10e13609b</guid>
+      <pubDate>Sun, 13 Dec 2026 11:33:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smoke rises from site of Serbia blast as cause remains unclear</title>
+      <link>https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-1986f913dbe1802d</guid>
+      <pubDate>Sun, 13 Dec 2026 10:38:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
+      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
+      <description>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube, datasette, bluesky</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-ebe3f0e51b869142</guid>
+      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-auth-atproto 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
+      <description>Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky, datasette, openai</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-3f095e39711bff80</guid>
+      <pubDate>Sat, 12 Dec 2026 23:35:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</title>
+      <link>https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories</link>
+      <description>“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-9a8b624de1995f2a</guid>
+      <pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google may have paused its work with data labeling startup Mercor</title>
+      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+      <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-1092c7a737a34361</guid>
+      <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Researchers derailed AI cyberattacks with video games</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
+      <description>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-1221b6ac423178de</guid>
+      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb</title>
+      <link>https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html</link>
+      <description>Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-d35b54192b931a5b</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
+      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
+      <description>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-2f46df91b6db5113</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI reportedly sees major revenue slowdown</title>
+      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
+      <description>OpenAI reportedly missed most of its revenue targets in November.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-77edadc1211cf3ff</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI’s new water and power numbers are missing the big picture</title>
+      <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
+      <description>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-be3cd8a1227feda5</guid>
+      <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
+    </item>
     <item>
       <title>Congress avoided a government shutdown — but get ready for new budget battles next year</title>
       <link>https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories</link>
@@ -679,125 +799,6 @@
       <category>theverge-ai</category>
       <guid isPermaLink="false">news-1d57f0c6bde26bb9</guid>
       <pubDate>Tue, 08 Dec 2026 13:35:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.</title>
-      <link>https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories</link>
-      <description>The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-166a8a53b46777b8</guid>
-      <pubDate>Tue, 08 Dec 2026 13:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return</title>
-      <link>https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories</link>
-      <description>Analysts say Nvidia’s business fundamentals look sound. But regulatory and accounting matters are weighing heavily on the shares.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-0d049d8923861351</guid>
-      <pubDate>Tue, 08 Dec 2026 13:19:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>New York Times sues SpaceX over Grok copyright infringement</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright</link>
-      <description>The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or "closely […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-f5057674b7581418</guid>
-      <pubDate>Tue, 08 Dec 2026 11:35:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
-      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
-      <description>Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-d225005933e13ff5</guid>
-      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Millennium expands access to OpenAI models and expertise</title>
-      <link>https://openai.com/index/millennium-expands-openai-access</link>
-      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-9d8294588bf0e28a</guid>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Post-quantum SSH on the Hub</title>
-      <link>https://huggingface.co/blog/ssh-post-quantum</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-58b934a41ffdc688</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
-      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
-      <description>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \ --model Qwen4-35B-A3B \ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-a941d232ddf26b17</guid>
-      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>A web app for running live transcription through Cohere Transcribe 2</title>
-      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-      <description>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here. I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - "ocean" becoming "oceonography" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-a465ea7fa9e60286</guid>
-      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hosted agents on your own AKS cluster, in public preview</title>
-      <link>https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/</link>
-      <description>Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started. The post Hosted agents on your own AKS cluster, in public preview appeared first on Microsoft Foundry Blog.</description>
-      <category>devblogs-msft-foundry</category>
-      <guid isPermaLink="false">news-be98d7e70bd3022c</guid>
-      <pubDate>Mon, 07 Dec 2026 21:32:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</title>
-      <link>https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/</link>
-      <description>Iran posted photos and video of a beached US Saronic Corsair drone boat.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-b6e5ccdd6482024e</guid>
-      <pubDate>Mon, 07 Dec 2026 19:02:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year</title>
-      <link>https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html</link>
-      <description>The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b43ca0d9d975bc56</guid>
-      <pubDate>Mon, 07 Dec 2026 14:25:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
-      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
-      <description>Tesla said it is also dissolving its special committee that was formed to handle the merger.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-f2ab25699fe3d61a</guid>
-      <pubDate>Mon, 07 Dec 2026 14:09:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI</title>
-      <link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link>
-      <description>Who decides about the moon?</description>
-      <category>import-ai</category>
-      <guid isPermaLink="false">news-5a3da60e49834e2d</guid>
-      <pubDate>Mon, 07 Dec 2026 14:02:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.</title>
-      <link>https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html</link>
-      <description>Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-ea959d98909fe7eb</guid>
-      <pubDate>Mon, 07 Dec 2026 14:01:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Standard of living drops in retirement as emergency savings lag and costs climb</title>
-      <link>https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories</link>
-      <description>35% of retirees reported saving much less than was needed for retirement, new research shows</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-ce5e80b01af44987</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
