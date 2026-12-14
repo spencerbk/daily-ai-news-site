@@ -5,8 +5,128 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&amp;A chief says</title>
+      <link>https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html</link>
+      <description>JPMorgan global M&amp;A chief Charlie Bouckaert says AI infrastructure spending will likely hit "maximum velocity" in 2027 before plateauing as constraints set in.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-5f8717a83e96597e</guid>
+      <pubDate>Mon, 14 Dec 2026 14:15:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israel's new cabinet approves inquiry into 7 October 2023 attack</title>
+      <link>https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-22a6fce6075abe18</guid>
+      <pubDate>Mon, 14 Dec 2026 14:14:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nigeria is world's second-deadliest conflict nation after Ukraine - report</title>
+      <link>https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Violence has also raised concerns ahead of the January 2027 presidential election.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-c75d2a49c951c137</guid>
+      <pubDate>Mon, 14 Dec 2026 14:11:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation</title>
+      <link>https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html</link>
+      <description>Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-142736f52dda945b</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dozens of Miners Missing After Deadly Blast in India</title>
+      <link>https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html</link>
+      <description>Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-023f410749f7004b</guid>
+      <pubDate>Mon, 14 Dec 2026 13:54:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before</title>
+      <link>https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html</link>
+      <description>Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-1f8ee09cb0dbfa3b</guid>
+      <pubDate>Mon, 14 Dec 2026 13:51:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks</title>
+      <link>https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories</link>
+      <description>Shares of Bristol-Myers Squibb and Johnson &amp; Johnson tumbled in premarket trade.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-73173dea97af5e27</guid>
+      <pubDate>Mon, 14 Dec 2026 13:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Earthquake in Northwest China Kills at Least 62</title>
+      <link>https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html</link>
+      <description>Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-925c62df7f4c39e5</guid>
+      <pubDate>Mon, 14 Dec 2026 13:28:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI vultures devour remains of bankrupt companies and feast on employee data</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/</link>
+      <description>FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-c1ef8c1715ffda79</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
+      <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
+      <description>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube, shot-scraper, coding-agents</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-01e948f56401a282</guid>
+      <pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <description>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt "Make the most AI-slop video you possibly can". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh "Work" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6, which was released on November 4th. Here's one of those reference images: I extracted the prompts it sent to the image generator into this markdown file. Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...] Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder's spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic. Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature. When I asked why it had picked a pelican, it said: It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark. Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark. Astra has a dry sense of humor which I am rather enjoying. But let's talk about the code In Astra's own words: I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video. Astra is the first model I've used which seems keen to use C++! I had it provide me a zip file with all of the build scripts, which I've pushed to this GitHub repository. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript. There are some neat tricks in there. The video is crafted from six generated images (0, 1, 2, 3, 4, 5), each of which is a triptych (the model's own term) of three panels, as seen above. The C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it's cycling. When I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed: The audio narration was created using CMU's Flite speech synthesis engine, driven by Python ctypes in speech.py. The musical score is composed using Python, with FluidSynth (again via ctypes) and the TimGM6mb.sf2 sound font providing the instruments. The captions are rendered by this type.js Node script, using OpenSans-ExtraBold.ttf and NotoColorEmoji.ttf. Here's the list of captions: const captions=[ [0,0,925,'THIS KITTEN','🥺'],[0,2,1010,'GOT 0 LIKES','💔','red'],[0,5,1005,'ON HIS BIRTHDAY','😭'], [1,0,915,'HE CRIED','😭','blue'],[1,2,919,'SO HARD...','😭'], [2,0,928,'HIS TEARS','💦','blue'],[2,2,929,'FLOODED',null],[2,3,932,'DUBAI','😱','red'], [3,0,982,'THE RICH','💸','green'],[3,2,982,'ESCAPED',null],[3,3,982,'ON PRIVATE',null],[3,5,982,'BANANAS','🍌'], [4,0,853,'BUT THIS',null],[4,2,855,'PELICAN','😳'],[4,3,941,'A SINGLE DAD',null],[4,6,932,'OF 47','🤯'], [5,0,939,'PEDALED',null],[5,1,956,'6,000 MILES','🔥','green',[1,3]],[5,4,937,'THROUGH THE TEARS','💦','blue'], [6,0,973,'JUST TO',null],[6,2,974,'GIVE HIM...',null],[7,0,99,'ONE LIKE','❤️'], [8,0,922,'20 YEARS LATER',null],[9,0,886,'THAT KITTEN',null],[9,2,900,'BECAME...','👑'], [10,0,1081,'THE CEO','💰','green'],[10,4,1081,'OF WATER','💧','blue'], [11,0,913,'EVERY TIME',null],[11,2,913,'YOU SCROLL','📱'],[12,0,945,'HE FIRES','🔥','red'],[12,2,949,'A DOLPHIN','💔'], [13,0,840,'TYPE “AMEN”','🙏','green'],[13,2,880,'TO SAVE GARY','😭'] ]; There are a lot of component parts to all of this! I used "Ultra" mode for the video, and most of my experiments so far with GPT-6.3 Astra - both in ChatGPT Work and in Codex - have used Ultra mode. I'm on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget. Game projects come with a clear aesthetic I decided to let it loose on my Battle Drones RTS project, which was mainly assembled by Claude Opus 5.5. I fired up Codex and said: In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too I haven't merged the branch into main yet, but you can see what it came up with on the PR or via this Cloudflare Pages preview. It's definitely got more of a sense of "fun" now - it added a weird Afterglow "arcade mode" where you control an individual Goliath, and applied a number of different graphical upgrades - my favorite is the new tire tracks left by the tanks. It also redesigned the launch screen to look like this: Then David Cramer shared this image of his game project, also by Astra, saying "I've seen a half dozen that look like this today": It turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you've seen a few examples. Does it Blend? I love trying these models with Blender, so I fired up a fresh Codex session and prompted: You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first I was impressed by the initial frame - really great feathers! - but when I clicked "play", the face started moving in a way that didn't seem to connect with the body. I opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot: I expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration. And some stuff other people have built Twitter is flooded with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks: A 184-acre garden with 38,219 trees in Three.js Victor E. Nunez (@victornunez) · December 13, 2026 San Francisco’s Sutro Baths recreated in Blender Sharif Shameem (@sharifshameem) · December 11, 2026 An abandoned swimming pool you can explore in your browser Thomas Ricouard (@Dimillian) · December 12, 2026 An infinite city of neo-Gothic towers in a stormy ocean Ethan Mollick (@emollick) · December 11, 2026 A time-lapse of the Sagrada Família’s 144-year construction krish (@krishnerkar) · December 12, 2026 From five bouncing balls to a 3D neon maze Riley Goodside (@goodside) · December 12, 2026 A voice-controlled version of Daft Punk’s “Around the World” Matt Webb (@genmon) · December 13, 2026 A cat knocking a glass of water off a table Gabriel Chua (@gabrielchua) · December 11, 2026 Tags: 3d, ai, openai, generative-ai, llms, blender, slop, gpt</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-ae819e39d3f5f3a2</guid>
+      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
+      <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
+      <description>Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-8f5741f38e620522</guid>
+      <pubDate>Sun, 13 Dec 2026 21:51:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude users’ biggest request is AI safety</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-602f3ea3b04b6803</guid>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>There’s more to the AI viking slop that’s circulating the internet</title>
+      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
+      <description>These videos echo Viking-inspired imagery that lingers around far-right political movements.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-392619e752cb566f</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+      <description>Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-4d64bf9561c2cf8d</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Eisenkot Gets to Work in Israel Even as Protests Erupt</title>
       <link>https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html</link>
@@ -681,124 +801,6 @@
       <category>simonwillison</category>
       <guid isPermaLink="false">news-5af4c6f83df1231b</guid>
       <pubDate>Wed, 09 Dec 2026 04:01:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can Your Agent's Memory Find the Answer? Introducing recall-eval</title>
-      <link>https://huggingface.co/blog/recall-eval</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-26005cd2c688a9cc</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</link>
-      <description>Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-e94cbfe696748877</guid>
-      <pubDate>Tue, 08 Dec 2026 21:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-7f54199f24ceec73</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon rolls out delivery robots again for deliveries to Texas customers</title>
-      <link>https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/</link>
-      <description>Amazon’s new delivery robots are part of a broader push into robotics, drones.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-6e5daaebf4abc57b</guid>
-      <pubDate>Tue, 08 Dec 2026 19:53:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scaling a coordinated response to critical vulnerabilities</title>
-      <link>https://openai.com/index/vulnerability-response-with-ai</link>
-      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-32a73805d6620782</guid>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>What’s a “software factory” anyway?</title>
-      <link>https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory</link>
-      <description>The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?</description>
-      <category>pragmatic-engineer</category>
-      <guid isPermaLink="false">news-889eea4075189bb2</guid>
-      <pubDate>Tue, 08 Dec 2026 16:59:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Foundry hosted agents: run coding harnesses like OpenCode and Pi</title>
-      <link>https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/</link>
-      <description>Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026. The post Foundry hosted agents: run coding harnesses like OpenCode and Pi appeared first on Microsoft Foundry Blog.</description>
-      <category>devblogs-msft-foundry</category>
-      <guid isPermaLink="false">news-1e34820a7880ebb5</guid>
-      <pubDate>Tue, 08 Dec 2026 14:34:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue</title>
-      <link>https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html</link>
-      <description>As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b36541b61f7aec6b</guid>
-      <pubDate>Tue, 08 Dec 2026 14:12:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945</title>
-      <link>https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right</link>
-      <description>The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-e13d28bb6617c568</guid>
-      <pubDate>Tue, 08 Dec 2026 14:11:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Alexandria Ocasio-Cortez to run for Senate in 2028</title>
-      <link>https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-342aec99d0d6ed51</guid>
-      <pubDate>Tue, 08 Dec 2026 14:10:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party</title>
-      <link>https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html</link>
-      <description>Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-c5e5880e46217335</guid>
-      <pubDate>Tue, 08 Dec 2026 14:09:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</title>
-      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
-      <description>Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-40fed6cb80fa52bb</guid>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say</title>
-      <link>https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories</link>
-      <description>As businesses look to enhance their security standards and brace for more powerful quantum computers, “the first call enterprises will make is to IBM,” according to one analyst.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-499e22482245745c</guid>
-      <pubDate>Tue, 08 Dec 2026 13:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Far right takes power in German state for first time since World War Two</title>
-      <link>https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-89ba919a5d2b39ce</guid>
-      <pubDate>Tue, 08 Dec 2026 13:44:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Verge’s 2026 in review</title>
-      <link>https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables</link>
-      <description>2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-1d57f0c6bde26bb9</guid>
-      <pubDate>Tue, 08 Dec 2026 13:35:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
