@@ -5,8 +5,166 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:30:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.</title>
+      <link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html</link>
+      <description>Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-4b323f24216f5c47</guid>
+      <pubDate>Fri, 18 Dec 2026 14:26:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inside Colossal Biosciences’ Push to Revive Extinct Species</title>
+      <link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html</link>
+      <description>Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-0ecd3d6f624c05f1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:25:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</title>
+      <link>https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories</link>
+      <description>“He’s promised to pay me back in full by the end of March.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-018842a5450169e4</guid>
+      <pubDate>Fri, 18 Dec 2026 14:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ukraine strikes Russian bridge to Crimea, Moscow-installed official says</title>
+      <link>https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-a23ede57b57acccd</guid>
+      <pubDate>Fri, 18 Dec 2026 14:08:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
+      <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
+      <description>“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-b5613691af47b5a3</guid>
+      <pubDate>Fri, 18 Dec 2026 14:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest</title>
+      <link>https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories</link>
+      <description>Revenue drops again, with particular weakness in Greater China.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-c74017536a03dd9c</guid>
+      <pubDate>Fri, 18 Dec 2026 14:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>German states back commission to assess possible AfD ban</title>
+      <link>https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-ed1af532a82ca473</guid>
+      <pubDate>Fri, 18 Dec 2026 14:01:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Germany Gives Vast New Powers to Intelligence Agencies</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
+      <description>A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-985b46605b004e82</guid>
+      <pubDate>Fri, 18 Dec 2026 13:58:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+      <description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-2d01740fb775e6fe</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Hang Xu</title>
+      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
+      <description>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu, with the perfect illustration of working with coding agents Tags: coding-agents, llms, ai, generative-ai</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-d9b1f9b0879d3545</guid>
+      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>llm-openai-via-codex 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+      <description>Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai, llm</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-f85ea63c67752538</guid>
+      <pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-e86c773126ef292a</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
+      <description>To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-51ece29d8d93b458</guid>
+      <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Thinking Machines launches its real-time AI model in limited preview</title>
+      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+      <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-1fd9096066a5613b</guid>
+      <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
+      <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
+      <description>Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-7496165dde4f4fbb</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-2bce7c1a02278a90</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI reportedly delays smart speaker as it mulls potential business use</title>
+      <link>https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/</link>
+      <description>OpenAI canceled plans to unveil the gadget this year.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-b5db69034a8de96f</guid>
+      <pubDate>Thu, 17 Dec 2026 21:45:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>LG announces "AI sidekick" software for its 2027 monitors</title>
+      <link>https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/</link>
+      <description>With AIbyME, the new monitors can have an area dedicated to a chatbot.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-d2aa08076f3d82a4</guid>
+      <pubDate>Thu, 17 Dec 2026 19:18:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Pulse: Why did Outlook Email go down for 24 hours?</title>
+      <link>https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go</link>
+      <description>Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage &amp; security incident, and more</description>
+      <category>pragmatic-engineer</category>
+      <guid isPermaLink="false">news-e5556e6553d52953</guid>
+      <pubDate>Thu, 17 Dec 2026 18:23:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-7379159793efdd5e</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.</title>
       <link>https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories</link>
@@ -643,166 +801,6 @@
       <category>marketwatch</category>
       <guid isPermaLink="false">news-f76bbfa3b29ec1ee</guid>
       <pubDate>Sun, 13 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal</title>
-      <link>https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html</link>
-      <description>Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-346e528044248866</guid>
-      <pubDate>Sun, 13 Dec 2026 12:36:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Me, Svalbard and the World’s Last Seeds</title>
-      <link>https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html</link>
-      <description>As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b57e7e0fc4ff8d3c</guid>
-      <pubDate>Sun, 13 Dec 2026 12:25:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Republicans win last two House seats of midterms following Louisiana runoffs</title>
-      <link>https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Saturday's vote was triggered after no candidate won a majority in November's midterm elections.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-dcb369d10e13609b</guid>
-      <pubDate>Sun, 13 Dec 2026 11:33:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Smoke rises from site of Serbia blast as cause remains unclear</title>
-      <link>https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-1986f913dbe1802d</guid>
-      <pubDate>Sun, 13 Dec 2026 10:38:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
-      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
-      <description>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube, datasette, bluesky</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-ebe3f0e51b869142</guid>
-      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-auth-atproto 0.1</title>
-      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
-      <description>Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky, datasette, openai</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-3f095e39711bff80</guid>
-      <pubDate>Sat, 12 Dec 2026 23:35:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</title>
-      <link>https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories</link>
-      <description>“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-9a8b624de1995f2a</guid>
-      <pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google may have paused its work with data labeling startup Mercor</title>
-      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-      <description>The news is ostensibly unrelated to accusations about Mercor's business in China.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-1092c7a737a34361</guid>
-      <pubDate>Sat, 12 Dec 2026 20:50:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Researchers derailed AI cyberattacks with video games</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</link>
-      <description>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-1221b6ac423178de</guid>
-      <pubDate>Sat, 12 Dec 2026 19:13:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb</title>
-      <link>https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html</link>
-      <description>Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-d35b54192b931a5b</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <description>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-2f46df91b6db5113</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI reportedly sees major revenue slowdown</title>
-      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-      <description>OpenAI reportedly missed most of its revenue targets in November.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-77edadc1211cf3ff</guid>
-      <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI’s new water and power numbers are missing the big picture</title>
-      <link>https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures</link>
-      <description>OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-be3cd8a1227feda5</guid>
-      <pubDate>Sat, 12 Dec 2026 17:24:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Congress avoided a government shutdown — but get ready for new budget battles next year</title>
-      <link>https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories</link>
-      <description>Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-d2f53bb1d2864c0d</guid>
-      <pubDate>Sat, 12 Dec 2026 14:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff</title>
-      <link>https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories</link>
-      <description>Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-379364a6caa37086</guid>
-      <pubDate>Sat, 12 Dec 2026 14:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>One person killed in 'targeted attack on Muslim community' at Milwaukee mosque</title>
-      <link>https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-aa10e84e66713808</guid>
-      <pubDate>Sat, 12 Dec 2026 14:21:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant</title>
-      <link>https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion</link>
-      <description>More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-2b86cba0d5da705d</guid>
-      <pubDate>Sat, 12 Dec 2026 14:18:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deadly Explosion Comes as Serbia Awaits a New Government</title>
-      <link>https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html</link>
-      <description>The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-ece093e9e9b61311</guid>
-      <pubDate>Sat, 12 Dec 2026 14:18:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?</title>
-      <link>https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories</link>
-      <description>“I’ve been applying for jobs for the last year, but nothing has worked out.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-cf0387bce14a0ead</guid>
-      <pubDate>Sat, 12 Dec 2026 14:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ex-Catalan president renews independence call after returning to Spain from exile</title>
-      <link>https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-065222504161bdc2</guid>
-      <pubDate>Sat, 12 Dec 2026 13:56:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
