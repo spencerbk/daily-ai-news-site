@@ -5,8 +5,120 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:30:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
+      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
+      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-7574c62343c2343c</guid>
+      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?</title>
+      <link>https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories</link>
+      <description>All investors want for Christmas is to break even in December.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-1fcec399f2bfcd2d</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</title>
+      <link>https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories</link>
+      <description>“I cannot get my head around spending.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-2031527f4f63beb8</guid>
+      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
+      <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
+      <description>“I’m referring to banks and other institutions being cyber attacked.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-b5613691af47b5a3</guid>
+      <pubDate>Sun, 20 Dec 2026 13:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
+      <description>Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-b9a13cb7a3deeb9c</guid>
+      <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
+      <link>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Its government releases documents dating back to the 16th Century it says support the historic claim.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-300b5b98c3343f8d</guid>
+      <pubDate>Sun, 20 Dec 2026 13:11:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+      <description>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-c42d35410246bad7</guid>
+      <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hezbollah Supporters Protest Lebanese Government in Beirut</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
+      <description>The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-688a84bc54c8ce06</guid>
+      <pubDate>Sun, 20 Dec 2026 11:34:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jordan executes three men over deadly church shooting</title>
+      <link>https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-c6f2289b90401c73</guid>
+      <pubDate>Sun, 20 Dec 2026 11:32:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
+      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
+      <description>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-0aef20c228a3368a</guid>
+      <pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <description>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski, Notes From Atop the AI Summit Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-bbc5bb7a87e2b81a</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-ec58ed4a7e9cc211</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <description>Anthropic said, "We expect this approach to be unpopular."</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a064e7997338f178</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>The year AI got better, and the backlash got worse</title>
+      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
+      <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-62ac0a4ffafce5f9</guid>
+      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hezbollah Demonstrations Shut Down Beirut Streets</title>
       <link>https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html</link>
@@ -24,14 +136,6 @@
       <pubDate>Sat, 19 Dec 2026 14:13:35 +0000</pubDate>
     </item>
     <item>
-      <title>The economy is beset by high inflation and an AI backlash. Will the new year be better?</title>
-      <link>https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories</link>
-      <description>High inflation, rising interest rates and AI anxiety pose obstacles to growth</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-4b91197efa3ce5a8</guid>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Of course AI can’t make GTA VI</title>
       <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
       <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]</description>
@@ -40,12 +144,12 @@
       <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
-      <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
-      <description>“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”</description>
+      <title>The economy is beset by high inflation and an AI backlash. Will the new year be better?</title>
+      <link>https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories</link>
+      <description>High inflation, rising interest rates and AI anxiety pose obstacles to growth</description>
       <category>marketwatch</category>
-      <guid isPermaLink="false">news-b5613691af47b5a3</guid>
-      <pubDate>Sat, 19 Dec 2026 13:45:00 +0000</pubDate>
+      <guid isPermaLink="false">news-4b91197efa3ce5a8</guid>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
@@ -698,109 +802,6 @@
       <category>techcrunch-ai</category>
       <guid isPermaLink="false">news-81906828a5ee968d</guid>
       <pubDate>Tue, 15 Dec 2026 12:24:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Neuralwatt says it can double inference capacity without new power plants — here’s how</title>
-      <link>https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/</link>
-      <description>Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-e87e02aded4583db</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>In 2026, AI entertainment was still too sloppy for its own good</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</link>
-      <description>Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-650a8d19d1a514a3</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fujifilm issues warning as vibe-coded firmware goes viral</title>
-      <link>https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software</link>
-      <description>Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than "Genuine Software" on its digital cameras may "cause damage" to the device […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-f75bb34ebc0ef46f</guid>
-      <pubDate>Tue, 15 Dec 2026 11:30:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>China's economy shows continued weakness in November as key economic indicators disappoint</title>
-      <link>https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html</link>
-      <description>China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-1ed709d99d9d8ab6</guid>
-      <pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oracle said it immediately sold Microsoft’s abandoned GPUs</title>
-      <link>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/</link>
-      <description>Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-34bcc91bb8c4ed68</guid>
-      <pubDate>Tue, 15 Dec 2026 01:06:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</title>
-      <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/</link>
-      <description>Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-aa83af113eb30d38</guid>
-      <pubDate>Tue, 15 Dec 2026 00:46:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</title>
-      <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
-      <description>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube, datasette, sqlite-utils</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-365b5631931128cb</guid>
-      <pubDate>Mon, 14 Dec 2026 23:52:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Sarah Drasner</title>
-      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-      <description>AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner, Recalculating How We Use WebAssembly Tags: sandboxing, webassembly</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-028845f087578b5c</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>sqlite-utils 4.4</title>
-      <link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link>
-      <description>Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette. Tags: sqlite-utils, annotated-release-notes</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-6d941193a2c2b48b</guid>
-      <pubDate>Mon, 14 Dec 2026 22:41:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-91f25bb73689731a</guid>
-      <pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-596894ac2d3e333e</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meet Skydive</title>
-      <link>https://openai.com/index/meet-skydive</link>
-      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-250fe17bbcbb989e</guid>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams</title>
-      <link>https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/</link>
-      <description>Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.</description>
-      <category>techcrunch-enterprise</category>
-      <guid isPermaLink="false">news-c2e665a36abdcab8</guid>
-      <pubDate>Mon, 14 Dec 2026 17:49:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
