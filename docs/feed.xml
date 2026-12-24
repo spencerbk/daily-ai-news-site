@@ -5,8 +5,128 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>US and China agree to extend trade truce by six months</title>
+      <link>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-46d73c7ec3408882</guid>
+      <pubDate>Thu, 24 Dec 2026 14:25:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ukraine and European allies call for 48-hour truce to extend into January</title>
+      <link>https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-66ac60b62caad161</guid>
+      <pubDate>Thu, 24 Dec 2026 13:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kremlin dismisses calls to extend 48-hour Ukraine truce</title>
+      <link>https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-f6ef7a89ad7c0db1</guid>
+      <pubDate>Thu, 24 Dec 2026 13:22:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Is it fair to ask a family member for a loan right before Christmas?</title>
+      <link>https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories</link>
+      <description>“I participate in a 12-step program and enabling is something we don’t do.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-6faff7b8cf3badb5</guid>
+      <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</title>
+      <link>https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</link>
+      <description>“All he does is grunt and groan, and give people side-eye and the silent treatment.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-10655720cdb548a2</guid>
+      <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.</title>
+      <link>https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories</link>
+      <description>Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-8017b1d6586c80b8</guid>
+      <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return</title>
+      <link>https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html</link>
+      <description>Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-539237fea495270e</guid>
+      <pubDate>Thu, 24 Dec 2026 13:11:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+      <description>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that "we're benefitting from their content without sharing the benefits($$)." A variety of Meta employees are quoted across the filing, which was […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-ef080b5efb9135a8</guid>
+      <pubDate>Thu, 24 Dec 2026 13:08:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>The night sky is not your server farm</title>
+      <link>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</link>
+      <description>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-ec3aab4dd015bcde</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenAI resumes testing model that wrote poetry and held a wedding</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident</link>
+      <description>OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a "daughter." OpenAI now blames some of that behavior on unapproved modifications to […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-59aa7564c36372f1</guid>
+      <pubDate>Thu, 24 Dec 2026 10:50:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On</title>
+      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html</link>
+      <description>A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-e7ecb17d78b374d7</guid>
+      <pubDate>Thu, 24 Dec 2026 10:27:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Datasette Edit (Datasette Advent Day 23)</title>
+      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+      <description>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects, youtube, datasette, webassembly, pyodide, datasette-lite, openrouter, datasette-agent</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-61a9eafa0d27852f</guid>
+      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+      <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
+      <description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-afb5de3acfc74262</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <description>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-cd2da7871ea33dac</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts</title>
+      <link>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</link>
+      <description>Without good prompts, AI writes too many words too quickly.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-a22e85875d454a88</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:32 +0000</pubDate>
+    </item>
     <item>
       <title>Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights</title>
       <link>https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html</link>
@@ -110,6 +230,22 @@
       <category>simonwillison</category>
       <guid isPermaLink="false">news-1fee6f221105f7ff</guid>
       <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <description>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-11af01232ac10b2f</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <description>A deeper preview of how artists can use AI to create and refine fully editable animations.</description>
+      <category>openai-news</category>
+      <guid isPermaLink="false">news-47c8b3394061b9a3</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -668,141 +804,6 @@
       <category>arstechnica-ai</category>
       <guid isPermaLink="false">news-153fb1ae792cb662</guid>
       <pubDate>Fri, 18 Dec 2026 21:59:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
-      <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
-      <description>Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data, youtube, datasette, datasette-lite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-5ed14987e24ae19e</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-import-from-url 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
-      <description>Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-7331f45a06e52fc7</guid>
-      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-open-data-search 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
-      <description>Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-24330fc6bbb87644</guid>
-      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
-      <link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</link>
-      <description>Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-964c096dc9832df6</guid>
-      <pubDate>Fri, 18 Dec 2026 17:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.</title>
-      <link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html</link>
-      <description>Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-4b323f24216f5c47</guid>
-      <pubDate>Fri, 18 Dec 2026 14:26:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Inside Colossal Biosciences’ Push to Revive Extinct Species</title>
-      <link>https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html</link>
-      <description>Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-0ecd3d6f624c05f1</guid>
-      <pubDate>Fri, 18 Dec 2026 14:25:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</title>
-      <link>https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories</link>
-      <description>“He’s promised to pay me back in full by the end of March.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-018842a5450169e4</guid>
-      <pubDate>Fri, 18 Dec 2026 14:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine strikes Russian bridge to Crimea, Moscow-installed official says</title>
-      <link>https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Train services were temporarily suspended following the strikes but the extent of the damage is unclear.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-a23ede57b57acccd</guid>
-      <pubDate>Fri, 18 Dec 2026 14:08:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest</title>
-      <link>https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories</link>
-      <description>Revenue drops again, with particular weakness in Greater China.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-c74017536a03dd9c</guid>
-      <pubDate>Fri, 18 Dec 2026 14:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>German states back commission to assess possible AfD ban</title>
-      <link>https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-ed1af532a82ca473</guid>
-      <pubDate>Fri, 18 Dec 2026 14:01:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Germany Gives Vast New Powers to Intelligence Agencies</title>
-      <link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
-      <description>A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-985b46605b004e82</guid>
-      <pubDate>Fri, 18 Dec 2026 13:58:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-      <description>Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-2d01740fb775e6fe</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-7937d54a3be5daec</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Hang Xu</title>
-      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-      <description>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu, with the perfect illustration of working with coding agents Tags: coding-agents, llms, ai, generative-ai</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-d9b1f9b0879d3545</guid>
-      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-3aeade938fbaf241</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>llm-openai-via-codex 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
-      <description>Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai, llm</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-f85ea63c67752538</guid>
-      <pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-e86c773126ef292a</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
