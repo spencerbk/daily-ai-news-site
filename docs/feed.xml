@@ -5,8 +5,128 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>China warns of global economic chaos over US chip law</title>
+      <link>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-90aff02431b9b9a7</guid>
+      <pubDate>Fri, 25 Dec 2026 14:01:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Photos: Christmas Celebrations Around the World</title>
+      <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
+      <description>The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-23549bd184cc3dd9</guid>
+      <pubDate>Fri, 25 Dec 2026 13:45:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</title>
+      <link>https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories</link>
+      <description>“I have no other income beyond Social Security, which I started receiving at 62.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-9805718d0a2ad6cd</guid>
+      <pubDate>Fri, 25 Dec 2026 13:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>US storms leave over 200,000 without power and travel disrupted on Christmas Day</title>
+      <link>https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-95a6ef938012bc2b</guid>
+      <pubDate>Fri, 25 Dec 2026 13:26:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Nepal’s Flood Survivors Need to Rebuild</title>
+      <link>https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html</link>
+      <description>Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-c41e2006d5279f06</guid>
+      <pubDate>Fri, 25 Dec 2026 13:23:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>London’s Biggest Christmas Tradition Is Turning Everything Off</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html</link>
+      <description>Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-4f39c54e4ba9ec9b</guid>
+      <pubDate>Fri, 25 Dec 2026 13:12:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</title>
+      <link>https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</link>
+      <description>“All he does is grunt and groan, and give people side-eye and the silent treatment.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-10655720cdb548a2</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jensen Huang and the dark side of the founder myth</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</link>
+      <description>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-c1091c55604d60f6</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+      <description>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite. Tags: youtube, datasette</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-c8c84f9757f21c9e</guid>
+      <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart</title>
+      <link>https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories</link>
+      <description>Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-2395f1777a1d1bdf</guid>
+      <pubDate>Fri, 25 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+      <description>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-bc6e3fc9b9f61b39</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
+      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-c556a47a1de8ae24</guid>
+      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
+      <description>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic operating system" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-dd87d41dc2fa5cdd</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why tech made us feel insane this year</title>
+      <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
+      <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-221d5fba85d45453</guid>
+      <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Popular to-do app Things now works with ChatGPT and Claude</title>
+      <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
+      <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-ff1d0d2ea57e6394</guid>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>US and China agree to extend trade truce by six months</title>
       <link>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -37,14 +157,6 @@
       <description>“I participate in a 12-step program and enabling is something we don’t do.”</description>
       <category>marketwatch</category>
       <guid isPermaLink="false">news-6faff7b8cf3badb5</guid>
-      <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</title>
-      <link>https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</link>
-      <description>“All he does is grunt and groan, and give people side-eye and the silent treatment.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-10655720cdb548a2</guid>
       <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
     </item>
     <item>
@@ -692,118 +804,6 @@
       <category>techcrunch-ai</category>
       <guid isPermaLink="false">news-ec58ed4a7e9cc211</guid>
       <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-      <description>Anthropic said, "We expect this approach to be unpopular."</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-a064e7997338f178</guid>
-      <pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>The year AI got better, and the backlash got worse</title>
-      <link>https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review</link>
-      <description>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-62ac0a4ffafce5f9</guid>
-      <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hezbollah Demonstrations Shut Down Beirut Streets</title>
-      <link>https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html</link>
-      <description>Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-7924ad79636b9c00</guid>
-      <pubDate>Sat, 19 Dec 2026 14:20:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget</title>
-      <link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
-      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-f3bdfa281ebe1e6f</guid>
-      <pubDate>Sat, 19 Dec 2026 14:13:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Of course AI can’t make GTA VI</title>
-      <link>https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games</link>
-      <description>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-e6d959b1ae835dec</guid>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The economy is beset by high inflation and an AI backlash. Will the new year be better?</title>
-      <link>https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories</link>
-      <description>High inflation, rising interest rates and AI anxiety pose obstacles to growth</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-4b91197efa3ce5a8</guid>
-      <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sydney to host William's environmental Earthshot Prize in 2027</title>
-      <link>https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The Prince of Wales says the region "is on the frontline of so many of the challenges our planet faces".</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-060af2479c815ae3</guid>
-      <pubDate>Sat, 19 Dec 2026 13:01:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Our favorite Installer things of 2026</title>
-      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-      <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-628588c4c4ef8887</guid>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dune distributor apologises for costume designer's comments after China premiere cancelled</title>
-      <link>https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Cinemas in several Chinese cities have also pulled advance screenings.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-fe8e7746efa17524</guid>
-      <pubDate>Sat, 19 Dec 2026 12:37:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Short Story</title>
-      <link>https://www.nytimes.com/2026/12/19/briefing/short-story.html</link>
-      <description>The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-4b10fa34a50108bb</guid>
-      <pubDate>Sat, 19 Dec 2026 11:23:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</title>
-      <link>https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html</link>
-      <description>Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-65afb7f0bacb902d</guid>
-      <pubDate>Sat, 19 Dec 2026 04:28:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
-      <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
-      <description>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-2cdcfbd5f187b6d6</guid>
-      <pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
-      <description>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-0c9d9d2aa4c8f6c7</guid>
-      <pubDate>Fri, 18 Dec 2026 22:19:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mom sues Google, says Gemini urged teen daughter to run away</title>
-      <link>https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</link>
-      <description>Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-153fb1ae792cb662</guid>
-      <pubDate>Fri, 18 Dec 2026 21:59:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
