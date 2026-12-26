@@ -5,8 +5,96 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
+      <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
+      <description>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-2ae0ca1014b79e70</guid>
+      <pubDate>Sat, 26 Dec 2026 14:20:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?</title>
+      <link>https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories</link>
+      <description>‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-257b4ccb219094b3</guid>
+      <pubDate>Sat, 26 Dec 2026 14:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Finland accuses Russia of new airspace violation, days after shooting down suspected missile</title>
+      <link>https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-d8aad28a0ac383cc</guid>
+      <pubDate>Sat, 26 Dec 2026 13:50:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>What to Know About the Anti-Government Protests in Israel</title>
+      <link>https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</link>
+      <description>Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-35aad3891c13acaa</guid>
+      <pubDate>Sat, 26 Dec 2026 13:32:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russia Hammers Kyiv After Christmas Cease-Fire Ends</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</link>
+      <description>The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-af27f68db44916fb</guid>
+      <pubDate>Sat, 26 Dec 2026 13:11:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russia resumes strikes across Ukraine after ceasefire ends</title>
+      <link>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-c89fbb4aa13fe463</guid>
+      <pubDate>Sat, 26 Dec 2026 13:05:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now</title>
+      <link>https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories</link>
+      <description>Nvidia and Micron are poised to lift S&amp;P 500 profit growth for one more year. Then come the tough questions.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-9b02f2a2492d5518</guid>
+      <pubDate>Sat, 26 Dec 2026 13:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries</title>
+      <link>https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories</link>
+      <description>Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-09854c2506eeb3a4</guid>
+      <pubDate>Sat, 26 Dec 2026 12:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Sholto Douglas, Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+      <description>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had "silently removed full protein sequences from our mutation SFT data" Tags: ai-ethics, anthropic, claude, generative-ai, ai, llms</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-12f54352f7717f8f</guid>
+      <pubDate>Sat, 26 Dec 2026 05:10:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 was the year AI pace-quitting became a thing</title>
+      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+      <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a8120882957d1798</guid>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pelican brass band Christmas carols</title>
+      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+      <description>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-d383c390fcb42366</guid>
+      <pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
+    </item>
     <item>
       <title>China warns of global economic chaos over US chip law</title>
       <link>https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss</link>
@@ -86,6 +174,14 @@
       <category>marketwatch</category>
       <guid isPermaLink="false">news-2395f1777a1d1bdf</guid>
       <pubDate>Fri, 25 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>datasette-sparklines 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+      <description>Release: datasette-sparklines 0.1 The plugin I built while recording this video. Tags: datasette</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-53c54162f59165cf</guid>
+      <pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
     </item>
     <item>
       <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
@@ -708,102 +804,6 @@
       <category>techcrunch-ai</category>
       <guid isPermaLink="false">news-a7de0e012d46f7b3</guid>
       <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
-      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
-      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-7574c62343c2343c</guid>
-      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?</title>
-      <link>https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories</link>
-      <description>All investors want for Christmas is to break even in December.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-1fcec399f2bfcd2d</guid>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?</title>
-      <link>https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories</link>
-      <description>“I cannot get my head around spending.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-2031527f4f63beb8</guid>
-      <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</title>
-      <link>https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories</link>
-      <description>“I’m referring to banks and other institutions being cyber attacked.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-b5613691af47b5a3</guid>
-      <pubDate>Sun, 20 Dec 2026 13:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again</title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
-      <description>Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-b9a13cb7a3deeb9c</guid>
-      <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Maldives says it has documents showing historic claim to Chagos Islands</title>
-      <link>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Its government releases documents dating back to the 16th Century it says support the historic claim.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-300b5b98c3343f8d</guid>
-      <pubDate>Sun, 20 Dec 2026 13:11:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
-      <description>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-c42d35410246bad7</guid>
-      <pubDate>Sun, 20 Dec 2026 11:59:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hezbollah Supporters Protest Lebanese Government in Beirut</title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
-      <description>The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-688a84bc54c8ce06</guid>
-      <pubDate>Sun, 20 Dec 2026 11:34:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jordan executes three men over deadly church shooting</title>
-      <link>https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-c6f2289b90401c73</guid>
-      <pubDate>Sun, 20 Dec 2026 11:32:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
-      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
-      <description>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-0aef20c228a3368a</guid>
-      <pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Maciej Cegłowski</title>
-      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
-      <description>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski, Notes From Atop the AI Summit Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-bbc5bb7a87e2b81a</guid>
-      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-ec58ed4a7e9cc211</guid>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
