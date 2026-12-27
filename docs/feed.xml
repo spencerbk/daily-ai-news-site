@@ -5,8 +5,112 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?</title>
+      <link>https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories</link>
+      <description>“If they can afford a $1,000 dog, they don’t need my help.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-437d1477ae41cd14</guid>
+      <pubDate>Sun, 27 Dec 2026 14:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?</title>
+      <link>https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories</link>
+      <description>The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-658d7a55f4e20036</guid>
+      <pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>In Yemen, an Ancient Port City Girds for War</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</link>
+      <description>Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-353f47658aa212c8</guid>
+      <pubDate>Sun, 27 Dec 2026 13:35:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>El Niño-linked heatwave in Bolivia kills 13, president says</title>
+      <link>https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>President Rodrigo Paz says he's "deeply saddened" by the deaths, as temperatures reached 40C.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-592a876d217e282f</guid>
+      <pubDate>Sun, 27 Dec 2026 13:34:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</title>
+      <link>https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories</link>
+      <description>“Her employer does not offer any retirement plan.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-eec545d8b845ed22</guid>
+      <pubDate>Sun, 27 Dec 2026 13:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Funeral taking place for Hezbollah commander killed in Israeli strike</title>
+      <link>https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-9f92ca6717abf94a</guid>
+      <pubDate>Sun, 27 Dec 2026 12:53:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <description>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's "dumb protocol", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git, open-source</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-f3df2abbd9888490</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Two women killed by intercepted Houthi missile debris in Riyadh, officials say</title>
+      <link>https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-109ee98725bf4703</guid>
+      <pubDate>Sun, 27 Dec 2026 12:01:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <description>Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher, open-source, ai, generative-ai, llms, coding-agents</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-c131aa7ec72dd660</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <description>My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News.Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to "restructure that method into a new class, then update the tests and docs and all points that use it" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt, hacker-news, coding-agents</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-1f42131e05e11d36</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration</title>
+      <link>https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html</link>
+      <description>Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-95a388603a5f896e</guid>
+      <pubDate>Sun, 27 Dec 2026 10:01:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-1088c21ad7967c5b</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+      <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a2c63a5590a1aa25</guid>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
+    </item>
     <item>
       <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
       <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
@@ -350,14 +454,6 @@
       <category>marketwatch</category>
       <guid isPermaLink="false">news-c133b880698ae516</guid>
       <pubDate>Wed, 23 Dec 2026 14:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</title>
-      <link>https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories</link>
-      <description>“Her employer does not offer any retirement plan.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-eec545d8b845ed22</guid>
-      <pubDate>Wed, 23 Dec 2026 14:15:00 +0000</pubDate>
     </item>
     <item>
       <title>UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon</title>
@@ -708,102 +804,6 @@
       <category>bbc-world</category>
       <guid isPermaLink="false">news-d8d1836130999150</guid>
       <pubDate>Mon, 21 Dec 2026 13:26:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>China threatens measures against US laws to restrict AI chip exports</title>
-      <link>https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-28a1b3b04d77c4a9</guid>
-      <pubDate>Mon, 21 Dec 2026 13:12:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>European investigators to help Serbia establish cause of deadly explosion</title>
-      <link>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-143a2ec0a7049fed</guid>
-      <pubDate>Mon, 21 Dec 2026 13:08:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize</title>
-      <link>https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories</link>
-      <description>The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-ee2503d12a5a60db</guid>
-      <pubDate>Mon, 21 Dec 2026 13:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.</title>
-      <link>https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories</link>
-      <description>A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-7baa63e33981d950</guid>
-      <pubDate>Mon, 21 Dec 2026 12:24:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>“The answer is no”: What comes next after Americans voted against data centers?</title>
-      <link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</link>
-      <description>Big AI questions loom for 2027 after Americans beat back data centers.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-12ce2ce351f0cc4f</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>When we look at AI all we see is ourselves</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know</link>
-      <description>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-590a5bff973cd79f</guid>
-      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <description>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-161319e6b534ba7a</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The next generation of game development</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-f63c4d8b71c53fa6</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-      <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-305e0e084d57ace6</guid>
-      <pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
-      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
-      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-53b50c02e22b87a3</guid>
-      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
-      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
-      <description>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube, datasette, web-components, datasette-lite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-c8f82caec708ccbc</guid>
-      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
-      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
-      <description>"If it replaces human creativity, then there's a problem."</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-a7de0e012d46f7b3</guid>
-      <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
