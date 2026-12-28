@@ -5,8 +5,120 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:30:09 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</link>
+      <description>President Trump said Cuba’s weapons could endanger the United States, though analysts said it was unclear how much of a threat they posed. Cuba rejected the U.S. rationale and said it had severed diplomatic ties with Washington.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-00b3e1b238e36753</guid>
+      <pubDate>Mon, 28 Dec 2026 14:27:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why Trump has Struggled to Find a Compliant New Leader in Cuba</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html</link>
+      <description>Administration officials have pressed spy agencies to identify a potential leader who could take power.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-9dd6eb643eb64aad</guid>
+      <pubDate>Mon, 28 Dec 2026 14:27:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html</link>
+      <description>The administration has cited Cuba’s drone and missile program to justify its strike.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-0f065605ae5c5243</guid>
+      <pubDate>Mon, 28 Dec 2026 14:26:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why has the US struck Cuba and what do we know so far?</title>
+      <link>https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-4a29f4e016f58d9a</guid>
+      <pubDate>Mon, 28 Dec 2026 14:23:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why has the US launched an attack on Cuba?</title>
+      <link>https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-87fe205646995731</guid>
+      <pubDate>Mon, 28 Dec 2026 14:19:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</title>
+      <link>https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories</link>
+      <description>“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-4718b098506672bb</guid>
+      <pubDate>Mon, 28 Dec 2026 14:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates</title>
+      <link>https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html</link>
+      <description>"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump</description>
+      <category>cnbc-finance</category>
+      <guid isPermaLink="false">news-3c7ecbbeb993096c</guid>
+      <pubDate>Mon, 28 Dec 2026 13:54:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</title>
+      <link>https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories</link>
+      <description>“Her employer does not offer any retirement plan.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-eec545d8b845ed22</guid>
+      <pubDate>Mon, 28 Dec 2026 13:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026 was the year that AI changed security forever</title>
+      <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
+      <description>The good, the bad, and the hype of AI's role in today's security regimens.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-535832d7115bdf52</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>I’m ready to hand my inbox over to AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
+      <description>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-a996544897333d40</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The year AI broke our faith in the written world</title>
+      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
+      <description>AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-ceb80ababb200ff3</guid>
+      <pubDate>Mon, 28 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The AI race to where?</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
+      <description>Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-24aa254149a06849</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
+      <link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+      <description>A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-9c96e181c4914d1d</guid>
+      <pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+      <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+      <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-8e170930ce66db74</guid>
+      <pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+    </item>
     <item>
       <title>I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?</title>
       <link>https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories</link>
@@ -38,14 +150,6 @@
       <category>bbc-world</category>
       <guid isPermaLink="false">news-592a876d217e282f</guid>
       <pubDate>Sun, 27 Dec 2026 13:34:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</title>
-      <link>https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories</link>
-      <description>“Her employer does not offer any retirement plan.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-eec545d8b845ed22</guid>
-      <pubDate>Sun, 27 Dec 2026 13:15:00 +0000</pubDate>
     </item>
     <item>
       <title>Funeral taking place for Hezbollah commander killed in Israeli strike</title>
@@ -702,108 +806,6 @@
       <category>simonwillison</category>
       <guid isPermaLink="false">news-c051e19295ca2576</guid>
       <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <description>Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for "MIT + NO CLAUDE" has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation, which I recorded as the following video: It took "make sure the physics of the animation are credible" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran "Generate an SVG of a pelican riding a bicycle" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant: A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024, and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai, generative-ai, llms, anthropic, claude, pelican-riding-a-bicycle, llm-release</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-8afd950883a73fe2</guid>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</title>
-      <link>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</link>
-      <description>In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-70e02b673f88e76d</guid>
-      <pubDate>Mon, 21 Dec 2026 21:55:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vibe coders take on Strava's $80 "Year in Sport" paywall</title>
-      <link>https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/</link>
-      <description>Developers are turning free data export into shareable cards.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-937f66906ced8ea5</guid>
-      <pubDate>Mon, 21 Dec 2026 21:44:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>When AI can outthink us, what still makes humans special?</title>
-      <link>https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/</link>
-      <description>A Catholic philosopher offers an alternative to Silicon Valley's moral vision.</description>
-      <category>arstechnica-ai</category>
-      <guid isPermaLink="false">news-9dc6c01753d556b2</guid>
-      <pubDate>Mon, 21 Dec 2026 21:08:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Datasette Files (Datasette Advent Day 21)</title>
-      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-      <description>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube, datasette, datasette-lite</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-71cca59d69581f24</guid>
-      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-a1a890e0b687450f</guid>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-      <category>huggingface-blog</category>
-      <guid isPermaLink="false">news-d7185ea5b9e127b4</guid>
-      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>What If Dark Matter Doesn’t Actually Exist?</title>
-      <link>https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html</link>
-      <description>Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-c6cecb200a394ec5</guid>
-      <pubDate>Mon, 21 Dec 2026 14:24:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Micron morphed into one of America’s biggest moneymakers — in three charts</title>
-      <link>https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories</link>
-      <description>Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-c6550a3729ec0bd6</guid>
-      <pubDate>Mon, 21 Dec 2026 14:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Introducing OpenAI Voyager</title>
-      <link>https://openai.com/index/voyager</link>
-      <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
-      <category>openai-news</category>
-      <guid isPermaLink="false">news-6c6bf9729b708b2e</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Instinct is the first AI agent given access to Amazon listings</title>
-      <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
-      <description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-130099018c78206b</guid>
-      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas</title>
-      <link>https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html</link>
-      <description>Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-e943673e8156f793</guid>
-      <pubDate>Mon, 21 Dec 2026 13:33:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Four Seasons singer Frankie Valli dies aged 92</title>
-      <link>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-d8d1836130999150</guid>
-      <pubDate>Mon, 21 Dec 2026 13:26:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
