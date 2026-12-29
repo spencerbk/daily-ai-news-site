@@ -5,8 +5,112 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:30:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>One dead and five injured after California Sikh temple shooting</title>
+      <link>https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-c72e6f27d754bc39</guid>
+      <pubDate>Tue, 29 Dec 2026 14:27:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Live Updates: World Leaders Question U.S. Rationale in Cuba Attack</title>
+      <link>https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump</link>
+      <description>The U.N. Security Council also planned an emergency session on Tuesday to discuss the American strikes in Havana.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-869dbddf8736b086</guid>
+      <pubDate>Tue, 29 Dec 2026 14:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Here’s the latest.</title>
+      <link>https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest</link>
+      <description>President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-c52f1871188b5778</guid>
+      <pubDate>Tue, 29 Dec 2026 14:13:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Law Experts Condemn Strike on Cuba</title>
+      <link>https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html</link>
+      <description>More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-9306f4d676126cc3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:11:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>PlayStation has been training AI on your personal data for months</title>
+      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+      <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-91e4d69ff76f2535</guid>
+      <pubDate>Tue, 29 Dec 2026 13:57:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ukrainian pilot among four killed in plane crash near Nigerian airport</title>
+      <link>https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>One survivor was recovered after the plane came down on Monday, authorities say.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-8904df593fadea61</guid>
+      <pubDate>Tue, 29 Dec 2026 13:52:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Here’s how to get your spark back at work in the new year</title>
+      <link>https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories</link>
+      <description>U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-fd68bc6b34691541</guid>
+      <pubDate>Tue, 29 Dec 2026 13:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?</title>
+      <link>https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories</link>
+      <description>“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-a23cffae4bd875f4</guid>
+      <pubDate>Tue, 29 Dec 2026 13:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A guide to Congress’ big plans for Big Tech</title>
+      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+      <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-0c742d8bacd1e99a</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude’s office suite is a logical step toward workplace slopification</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+      <description>Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-6577ca1e06b83efc</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How weak U.S. Treasury auctions are leading global bond markets lower</title>
+      <link>https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories</link>
+      <description>It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-c6dba45d606da164</guid>
+      <pubDate>Tue, 29 Dec 2026 12:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
+      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
+      <description>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a5afb46d3620af15</guid>
+      <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Can a word-guessing game keep AI under control?</title>
+      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
+      <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-89a3a6fec92336ef</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
+    </item>
     <item>
       <title>Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says</title>
       <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</link>
@@ -702,110 +806,6 @@
       <category>arstechnica-ai</category>
       <guid isPermaLink="false">news-e910a601dff810ae</guid>
       <pubDate>Tue, 22 Dec 2026 17:20:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)</title>
-      <link>https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2</link>
-      <description>Building software factories, organizational change from the inside, &amp; reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals</description>
-      <category>pragmatic-engineer</category>
-      <guid isPermaLink="false">news-06640b6151222509</guid>
-      <pubDate>Tue, 22 Dec 2026 15:35:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>What to Know About the Mysterious New MERS Cases in China</title>
-      <link>https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html</link>
-      <description>Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-1482c13cbfeac336</guid>
-      <pubDate>Tue, 22 Dec 2026 14:23:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Major Xbox outage stops some gamers from logging in and playing games</title>
-      <link>https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Xbox said it was investigating and "working to get things back to normal as soon as possible".</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-2f1676b53bdde3fd</guid>
-      <pubDate>Tue, 22 Dec 2026 14:22:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Billionaire at the Center of Russia’s Weapons Deals With Iran</title>
-      <link>https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</link>
-      <description>Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-a7af291536d3ba86</guid>
-      <pubDate>Tue, 22 Dec 2026 14:13:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
-      <link>https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-0b7ef7424e6646ed</guid>
-      <pubDate>Tue, 22 Dec 2026 14:07:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>China and EU criticise US move to restrict AI chip exports</title>
-      <link>https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-1ee2b4c97a5c567d</guid>
-      <pubDate>Tue, 22 Dec 2026 14:04:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Dell’s stock defied the doubters to become one of the S&amp;P 500’s biggest winners this year</title>
-      <link>https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories</link>
-      <description>Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-11d9c391d803c001</guid>
-      <pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement</title>
-      <link>https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories</link>
-      <description>Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-d03fdc5c998cec2f</guid>
-      <pubDate>Tue, 22 Dec 2026 13:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
-      <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
-      <description>Meta’s Muse faces an antitrust challenge in India just days after its debut.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-5ea2b5edf09cf9a6</guid>
-      <pubDate>Tue, 22 Dec 2026 13:33:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google admits AI search is making ‘far fewer people’ visit websites</title>
-      <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
-      <description>Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that "far fewer people" are clicking through to the sources […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-4f1781f0ccba0930</guid>
-      <pubDate>Tue, 22 Dec 2026 13:27:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Christmas tree indicator points to cautious consumer spending</title>
-      <link>https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html</link>
-      <description>A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.</description>
-      <category>cnbc-finance</category>
-      <guid isPermaLink="false">news-33fa2bed941a5596</guid>
-      <pubDate>Tue, 22 Dec 2026 13:02:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta Muses can now talk to each other</title>
-      <link>https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces</link>
-      <description>Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-ea13722bb6763dac</guid>
-      <pubDate>Tue, 22 Dec 2026 10:41:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quoting Artificial Analysis</title>
-      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
-      <description>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic, claude, artificial-analysis, llm-pricing, generative-ai, ai, llms</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-c051e19295ca2576</guid>
-      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
