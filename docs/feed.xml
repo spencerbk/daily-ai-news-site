@@ -5,8 +5,128 @@
     <link>https://spencerbk.github.io/daily-ai-news-site/feed.xml</link>
     <description>Daily News Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:30:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Israeli Strikes Kill 14 People in Gaza, Health Officials Say</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html</link>
+      <description>The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-12d2b7271aa72537</guid>
+      <pubDate>Fri, 01 Jan 2027 14:23:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon</title>
+      <link>https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html</link>
+      <description>Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-43472f95bd9ba213</guid>
+      <pubDate>Fri, 01 Jan 2027 14:22:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Iran to Host Talks With Regional Powers as Trump Weighs Strikes</title>
+      <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html</link>
+      <description>The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</description>
+      <category>nyt-world</category>
+      <guid isPermaLink="false">news-1a82df211bc5132b</guid>
+      <pubDate>Fri, 01 Jan 2027 14:16:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?</title>
+      <link>https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories</link>
+      <description>“I don’t like the idea of him being retired while I’m still working.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-7c32bc89567443aa</guid>
+      <pubDate>Fri, 01 Jan 2027 13:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>News of Kashmir avalanche did not reach outside world for days, locals tell BBC</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-02eb53c2e05f1598</guid>
+      <pubDate>Fri, 01 Jan 2027 13:10:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meet the new tech laws of 2027</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]</description>
+      <category>theverge-ai</category>
+      <guid isPermaLink="false">news-c6fd94d5401c2a25</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>'A flood of emotions' - One year on from deadly Swiss ski resort fire</title>
+      <link>https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.</description>
+      <category>bbc-world</category>
+      <guid isPermaLink="false">news-f6bfa43fae1f1de1</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?</title>
+      <link>https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories</link>
+      <description>“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-983fd24e68070ec0</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The year’s most popular Moneyist letter came from a Walmart worker in his 70s</title>
+      <link>https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories</link>
+      <description>Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.</description>
+      <category>marketwatch</category>
+      <guid isPermaLink="false">news-2395f1777a1d1bdf</guid>
+      <pubDate>Fri, 01 Jan 2027 12:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <description>Physical AI trends to watch are remaking work, war, and robotics supply chains.</description>
+      <category>arstechnica-ai</category>
+      <guid isPermaLink="false">news-b9e991443f396415</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <description>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-c530fce9a48a9259</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>unkernel</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <description>unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS. I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell("uname -a").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-7e12399281ecf091</guid>
+      <pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <description>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5. Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle. And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin, who previously co-founded xAI. River-1-Base is a "2.66T-parameter open-weight model (52.8B active, 1M context)": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai, generative-ai, llms, training-data, grok, llm-release, xai</description>
+      <category>simonwillison</category>
+      <guid isPermaLink="false">news-3c8da843a2a499da</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <description>AI may be coming up with ideas of its own now, including a strange new kind of math.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-a1e8725328a24e73</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <description>From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.</description>
+      <category>techcrunch-ai</category>
+      <guid isPermaLink="false">news-787488f77b6ecc35</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>Learn how to moneymaxx in the new year</title>
       <link>https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories</link>
@@ -222,6 +342,13 @@
       <category>techcrunch-ai</category>
       <guid isPermaLink="false">news-fe00794231f42202</guid>
       <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <category>huggingface-blog</category>
+      <guid isPermaLink="false">news-5ad9c8e16bd3f669</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>We dug, we pestered, we published: our favorite scoops of 2026</title>
@@ -678,134 +805,6 @@
       <category>bbc-world</category>
       <guid isPermaLink="false">news-95a6ef938012bc2b</guid>
       <pubDate>Fri, 25 Dec 2026 13:26:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Nepal’s Flood Survivors Need to Rebuild</title>
-      <link>https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html</link>
-      <description>Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-c41e2006d5279f06</guid>
-      <pubDate>Fri, 25 Dec 2026 13:23:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>London’s Biggest Christmas Tradition Is Turning Everything Off</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html</link>
-      <description>Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.</description>
-      <category>nyt-world</category>
-      <guid isPermaLink="false">news-4f39c54e4ba9ec9b</guid>
-      <pubDate>Fri, 25 Dec 2026 13:12:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?</title>
-      <link>https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories</link>
-      <description>“All he does is grunt and groan, and give people side-eye and the silent treatment.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-10655720cdb548a2</guid>
-      <pubDate>Fri, 25 Dec 2026 12:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jensen Huang and the dark side of the founder myth</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth</link>
-      <description>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-c1091c55604d60f6</guid>
-      <pubDate>Fri, 25 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
-      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
-      <description>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite. Tags: youtube, datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-c8c84f9757f21c9e</guid>
-      <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart</title>
-      <link>https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories</link>
-      <description>Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-2395f1777a1d1bdf</guid>
-      <pubDate>Fri, 25 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-sparklines 0.1</title>
-      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
-      <description>Release: datasette-sparklines 0.1 The plugin I built while recording this video. Tags: datasette</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-53c54162f59165cf</guid>
-      <pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
-      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
-      <description>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky</description>
-      <category>simonwillison</category>
-      <guid isPermaLink="false">news-bc6e3fc9b9f61b39</guid>
-      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
-      <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
-      <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-c556a47a1de8ae24</guid>
-      <pubDate>Thu, 24 Dec 2026 22:32:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
-      <description>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic operating system" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]</description>
-      <category>theverge-ai</category>
-      <guid isPermaLink="false">news-dd87d41dc2fa5cdd</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Why tech made us feel insane this year</title>
-      <link>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</link>
-      <description>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-221d5fba85d45453</guid>
-      <pubDate>Thu, 24 Dec 2026 16:01:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Popular to-do app Things now works with ChatGPT and Claude</title>
-      <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
-      <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
-      <category>techcrunch-ai</category>
-      <guid isPermaLink="false">news-ff1d0d2ea57e6394</guid>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>US and China agree to extend trade truce by six months</title>
-      <link>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-46d73c7ec3408882</guid>
-      <pubDate>Thu, 24 Dec 2026 14:25:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ukraine and European allies call for 48-hour truce to extend into January</title>
-      <link>https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-66ac60b62caad161</guid>
-      <pubDate>Thu, 24 Dec 2026 13:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kremlin dismisses calls to extend 48-hour Ukraine truce</title>
-      <link>https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.</description>
-      <category>bbc-world</category>
-      <guid isPermaLink="false">news-f6ef7a89ad7c0db1</guid>
-      <pubDate>Thu, 24 Dec 2026 13:22:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Is it fair to ask a family member for a loan right before Christmas?</title>
-      <link>https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories</link>
-      <description>“I participate in a 12-step program and enabling is something we don’t do.”</description>
-      <category>marketwatch</category>
-      <guid isPermaLink="false">news-6faff7b8cf3badb5</guid>
-      <pubDate>Thu, 24 Dec 2026 13:15:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
